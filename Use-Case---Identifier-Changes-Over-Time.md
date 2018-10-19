@@ -5,3 +5,5 @@ Empirical evidence and a robustness metric for stability of identifiers for herb
 # Points of Contact
 
 Patrick Sweeney, Gil Nelson, Ed Gilbert
+
+https://onlinelibrary.wiley.com/doi/full/10.1002/aps3.1027
