@@ -4,4 +4,4 @@ Empirical evidence and a robustness metric for stability of identifiers for herb
 
 # Points of Contact
 
-Patrick Sweeney, Gil Nelson, Ed Gilbert. 2018. Use of globally unique identifiers (GUIDs) to link herbarium specimen records to physical specimens . https://onlinelibrary.wiley.com/doi/full/10.1002/aps3.1027
+Patrick Sweeney, Gil Nelson, Ed Gilbert. 2018. Use of globally unique identifiers (GUIDs) to link herbarium specimen records to physical specimens . https://doi.org/10.1002/aps3.1027 .
