@@ -1,5 +1,7 @@
-Patrick Sweeney, Gil Nelson, Ed Gilbert
-
 Abstract:
+
 Empirical evidence and a robustness metric for stability of identifiers for herbaria specimen records. By measuring the temporal dynamics of occurrence ids in a consistent way (versioned preston crawls), the best practices of using opaque identiferis instead of semantic identifiers as proposed by Nelson et al. 2018 can be supported with evidence including and beyond herbarium specimen. 
 
+Points of Contact:
+
+Patrick Sweeney, Gil Nelson, Ed Gilbert
