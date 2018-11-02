@@ -21,7 +21,7 @@ Liz - scientist
 
 # Preconditions
 * GUODA contains GBIF
-* GUODA contains NCEI
+* GUODA contains NCEI's elevation and precipitation datasets.  
 * NCEI is queriable in GUODA
 * There is a way for Liz to access GUODA via her own jupyter notebook
 * Liz knows how to code and use GUODA
