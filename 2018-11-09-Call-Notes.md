@@ -1,3 +1,5 @@
+copied from https://pad.carpentries.org/collab -
+
 ## Date / Time
 9 November 2018
 13:00 EST
