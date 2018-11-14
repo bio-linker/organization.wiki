@@ -11,3 +11,7 @@ you can construct quite a number of  (sometimes questionable) occurrence records
 
 Carl Boettiger
 UC Berkeley, Ropensci / Population Ecology / Open Data collaboration tools
+
+# Related
+
+Poelen, Jorrit H. (2018). A biodiversity dataset graph: DataONE (Version 0.0.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.1486279
