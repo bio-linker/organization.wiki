@@ -54,18 +54,19 @@ Jose - how to we capture the evolution of graph of datasets over time? how outda
 
 PIPELINE 1
 A sample pipeline for updating a biodiversity knowledge graph
-
+```
 preston ls | dwca2parquet | records2identifiers | graphMerge
 
 preston ls: output: list of hash urls 
 dwca2parquet: output: list of base parquet folder URI ? 
 records2identifiers: in: parquet of records, out: triple/quads of identifiers found in records 
 graphMerge: in: triple/quads of identifiers, out: updated graph structure of relations between identifiers
-
+```
 
 PIPELINE 2
 A sample pipeline for analyzing a biodiversity knowledge graph: detecting duplicates
 
+```
 preston ls | dwca2parquet | record2hashtree |  trees2forest | forest2similarity | similarities2identifiers | graphMerge
 
 what does the hashtree look like for dwc occurrences? 
@@ -82,7 +83,7 @@ record root [supersuperhash] - { [superhash1], [superhash2], [superhash3], ... }
 where hash = f(key1, value1)
 and 
 superhash = f(hash1, hash2, ...) 
-
+```
 the hash function can be a straight sha256 hash, but more interestingly, a more semantically relevant hash (e.g., Homo sapiens is more like Homo, then Gallus gallus is to Homo)
 
 Desired hash function behavior: (hash1 - hash2) is proportional to a human's interpretation of (value1 - value2)
@@ -95,19 +96,24 @@ Desired hash function behavior: (hash1 - hash2) is proportional to a human's int
 
 
 NOT what I would do:
-    
+```    
     /srv/preston/archive/a/b/3/c/ab3c21383a82348/dwca.zip
-                                                                              /taxa.parquet
-                                                                             /occurrence.parquet
-                                                                             
+                                                /taxa.parquet
+                                                /occurrence.parquet
+```
+
+```                                                                             
 MAYBE:
+```
 preston ls | dwca2parquet | preston
 
 /var/www/html/taxa.parquet
 
     /srv/preston/archive/a/b/3/c/ab3c21383a82348/dwca.zip (=data)
     /srv/preston/archive/f/4/3/1/f431a732626ccb33/taxa.parquet (=data)
+```
 
+```
 echo "ab3c21383a82348" | dwca2parquet -o nquad/outputhash > output.nq
 
 hash://sha256/f431a732626ccb33
@@ -128,5 +134,5 @@ select ?taxa-parquet where {
 ?taxa-parquet isA <taxa-type> .
  ?taxa-parquet format <parquet> .
 }
-
+```
 "preston put" makes preston a laboratory, not just an observatory
