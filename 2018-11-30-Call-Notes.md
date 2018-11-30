@@ -10,6 +10,8 @@ All content is publicly available under the Creative Commons Attribution License
 
 previous notes https://github.com/bio-linker/organization/wiki/2018-11-16-Call-Notes 
 
+https://pad.carpentries.org/collab
+
 ## Date / Time 
 30 November 2018 13:00 EST  
 @ https://appear.in/jhpoelen
