@@ -90,4 +90,5 @@ How does this related to our use cases: freshdata / effechecka use case? GenBank
 
 Prior art? http://biscicol.blogspot.com/
 
-
+https://nsf.gov/awardsearch/simpleSearchResult?queryText=BiSciCol
+https://github.com/biscicol/triplifier
