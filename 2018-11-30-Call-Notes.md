@@ -17,6 +17,7 @@ https://pad.carpentries.org/collab
 @ https://appear.in/jhpoelen
 
 ## Attendees 
+Jorrit, Matt
 
  ## Agenda  
 1. use case review / short list 
