@@ -14,4 +14,4 @@ Steps:
 
 iDigBio uses ```etags```, sha1 hashes of a json representation to detect changes in darwin core records. E.g., https://github.com/iDigBio/idb-backend/blob/47b7eca9f4ee56723c8d9ddb1ed51bdcaa8a2751/idb/helpers/etags.py#L6 . The detection of updates is done at https://github.com/iDigBio/idb-backend/blob/9221e9fd044527657dbdede3954fcf379c614e37/idigbio_ingestion/db_check.py#L238 . 
 
-More details needed to fully understand the diff strategy used.
+More details needed to fully understand the diff strategy used. Opened https://github.com/iDigBio/idb-backend/issues/42 to discover existing documentation.
