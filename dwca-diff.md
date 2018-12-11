@@ -15,7 +15,7 @@ Steps:
 iDigBio uses ```etags```, sha1 hashes of a json representation to detect changes in darwin core records. E.g., https://github.com/iDigBio/idb-backend/blob/47b7eca9f4ee56723c8d9ddb1ed51bdcaa8a2751/idb/helpers/etags.py#L6 . The detection of updates is done at https://github.com/iDigBio/idb-backend/blob/9221e9fd044527657dbdede3954fcf379c614e37/idigbio_ingestion/db_check.py#L238 . Also, see https://github.com/iDigBio/idb-backend/issues/42#issuecomment-446052726 .
 
 
-# Related
+# Remotely Related
 
 H.Gomaa, W. & A. Fahmy, A., 2013. A Survey of Text Similarity Approaches. International Journal of Computer Applications, 68(13), pp.13–18. Available at: http://dx.doi.org/10.5120/11638-7118. Also see, https://pdfs.semanticscholar.org/5b5c/a878c534aee3882a038ef9e82f46e102131b.pdf .
 
