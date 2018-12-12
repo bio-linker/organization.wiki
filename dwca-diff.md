@@ -20,3 +20,5 @@ iDigBio uses ```etags```, sha1 hashes of a json representation to detect changes
 H.Gomaa, W. & A. Fahmy, A., 2013. A Survey of Text Similarity Approaches. International Journal of Computer Applications, 68(13), pp.13–18. Available at: http://dx.doi.org/10.5120/11638-7118. Also see, https://pdfs.semanticscholar.org/5b5c/a878c534aee3882a038ef9e82f46e102131b.pdf .
 
 Andrew Tridgell & Paul Mackerras. 1998. The rsync algorithm.  Available at: https://rsync.samba.org/tech_report/tech_report.html
+
+From http://biscicol.blogspot.com/p/home.html - "[...]BiSciCol is designed on the simple premise that changes to data objects are trackable with GUIDs, and that semantic relationships are assignable and discoverable among physical and data objects, for example when a specimen is imaged or sampled for DNA extraction. Ultimately, this project enables discovery, accessibility, and networking of collections, in order to advance semantic interoperability for collection information systems. [...]"
