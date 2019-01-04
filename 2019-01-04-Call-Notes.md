@@ -15,7 +15,7 @@ previous notes https://github.com/bio-linker/organization/wiki/2018-11-30-Call-N
 @ https://appear.in/jhpoelen
 
 ## Attendees 
-Jorrit, Matt, Jose
+Jorrit, Matt, Jose, Icaro
 
  ## Agenda  
 1. What things does Jorrit use that he needs a replacement for Matt for
