@@ -23,24 +23,40 @@ Jorrit, Matt, Jose, Icaro
 ## Notes 
 
 Jose - Matt's last day. 
+
 Icaro - cannot access to servers yet
+
 Matt - is going to add personal ssh key to said servers . Nicolas and Richard also currently have admin access.
+
 Jose - my preference would be to have Matt provide Icaro access before the end of today. 
+
 Matt - about server maintenance - Jenkins master was freed for inodes / HDFS is mostly full again, one HDFS node was down / https://github.com/bio-guoda/guoda-services/issues / Jupyter server seems to run forever / main maintanance is to make sure that disk have enough space / inodes. Main bottlenecks - storage space. Potential fix - stop making weekly copies of iDigBio 
-Icaro - I'd like to know which data can be delete and which should be archived / backed-up . 
+Icaro - I'd like to know which data can be delete and which should be archived / backed-up .
+ 
 Matt - I clean out temporary files and old files. I've archived weekly iDigBio snapshots from HDFS to storage7.acis.ufl.edu .
+
 Matt - next time I clean up the storage I'll put it in a ticket or otherwise document so that Icaro can reproduce.
+
 Matt - HDFS should be fixed up by the end of today. The addition of monitoring of systems might help to proactively fix disk outages, service outages as they happens. 
+
 Icaro - Are there more admin UIs in addition to jenkins. 
+
 Matt - Mesos and Marathon is open / once you get to the port, you can administer. Mesos admin is used to kill jobs and frameworks. Marathon to deploy the effechecka API or other long running processes. Jupyter has an admin UI . This admin UI is mainly used to kill notebooks that have been left open.
+
 Jose - (to Matt) have you made a mapping to which machine hosts what server? 
+
 Matt - Yes. Physical machine are in the "inventory" (google spreadsheet) and virtual machines are available through VM Management interfaces. 
+
 Jorrit - Who's managing the hardware? 
+
 Matt - For the time being, Nicolas and Richard maintain hardware and have access to the inventory spreadsheet . 
 
 Matt - guoda.bio is owned by acis / idigbio at gandi / deeplinker.bio is currently owned by Matt via GoDaddy. 
+
 Jose - moving domains to acis sounds like a good plan 
+
 Icaro - I haven't worked with Jenkins, Apache Spark, Mesos and Marathon. I have some experience with HDFS and a little with Jupyter. Can you give me some example of how to run examples on how to use the existing infrastructure? I'd like have a starting point with explicit examples. 
+
 Jose - suggest to include another student in these meetings 
 
 ## Previous Notes
