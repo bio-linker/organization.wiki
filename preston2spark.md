@@ -14,17 +14,17 @@ early draft, semi-organized notes
 
 ## Use Case 1: use dwca2parquet 
 
-A work in progress exists that translates Darwin Core Archives to [Parquet](https://parquet.apache.org). Parquet is a columnar data format that was created to efficiently store structured data suitable for distributed computing. 
+A work in progress exists that translates Darwin Core Archives to [Parquet](https://parquet.apache.org). Parquet is a columnar data format that was created to efficiently store structured data suitable for distributed computing. Project that contains dwca2parquet sits in https://github.com/bio-guoda/idigbio-spark 
 
 Pros:
-Uses meta.xml schema for column definitions
-Easy to integrate across different dcwa due to schema merging
+1. Uses meta.xml schema for column definitions
+1. Easy to integrate across different dcwa due to schema merging
 
 
 Cons:
-Only usable for dwca
-Only supports unpacked darwin core archives
-Dwca need to be valid
+1. Only usable for dwca
+1. Only supports unpacked darwin core archives
+1. Dwca need to be valid
 
 
 ## Use Case 2: Write tools to directly import datasets from Preston
@@ -101,10 +101,11 @@ case class ZipEntries(path: String, entry: String, lineNumber: Int, line: String
   }
 ```
 
-Some initial experiments of running this scripts against a large corpus of dwca suggest that the approach works for relatively small dwca zip archives. However, when larger zip files are used >>1 MB, more work is needed to tune memory usage. Source code comments in ```sparkContext.binaryFiles``` suggest that the method works well for small files, but "performance is limited" for larger files. For log details on run at Feb 2019, please see https://gist.github.com/jhpoelen/f9ae57c2034486971e022beb35c31511 .  
+Some initial experiments of running this scripts against a large corpus of dwca suggest that the approach works for relatively small dwca zip archives. However, when larger zip files are used >>1 MB, more work is needed to tune memory usage. Source code comments in ```sparkContext.binaryFiles``` suggest (see [SparkContext note](https://github.com/apache/spark/blob/master/core%2Fsrc%2Fmain%2Fscala%2Forg%2Fapache%2Fspark%2FSparkContext.scala#L917)) that the method works well for small files, but "performance may cause bad performance" for larger files. For log details on run at Feb 2019, please see https://gist.github.com/jhpoelen/f9ae57c2034486971e022beb35c31511 .  
 
 Pros:
 1. reads directly from Preston data folder
+1. able to leverage distributed processing of arbitrary (binary or text) files
 1. allows to transform source data on the fly
 
 Cons:
