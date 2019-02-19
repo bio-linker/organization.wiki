@@ -1,7 +1,7 @@
 previous notes https://github.com/bio-linker/organization/wiki/2019-02-12-Call-Notes 
 
 ## Date / Time 
-26 Feb 2019 13:00 EST (Tue) 
+19 Feb 2019 13:00 EST (Tue) 
 video/voice @ https://appear.in/jhpoelen
 notes @ https://pad.carpentries.org/collab 
 
