@@ -6,3 +6,10 @@ Jen still is interested in only occurrence - when, where, what of occurrence. On
 # Points of Contacts
 Jen Hammock 
 Encyclopedia of Life / Trait Bank / GUODA
+
+# Links
+
+ * https://gimmefreshdata.github.io
+ * https://github.com/gimmefreshdata/freshdata/wiki/architecture
+ * https://github.com/bio-linker/organization/wiki/Use-Case---FreshData
+
