@@ -6,7 +6,7 @@ video/voice @ https://appear.in/jhpoelen
 notes @ https://pad.carpentries.org/collab 
 
 ## Attendees 
-Jorrit, Jose, Icaro, Michael
+Jorrit, Icaro, Michael
 
  ## Agenda  
 1. previous action items / updates (incl.  )
