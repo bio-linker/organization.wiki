@@ -16,7 +16,7 @@ Jorrit, Jose, Icaro, Michael
 1. May paper topic / schedule 2018-2020 
 1. migration of data observatories to UFL servers (not too urgent)
 
-## Previous Notes
+## Notes
 
 Icaro - sent a diagram with algorithm about Preston. Suggest to add more introduction rather than jumping straight into the diagram. Some questions remain. Installed spark on my laptop, and able to integrate jupyter with spark. Next step to copy a parquet file locally . Blocked on running out of space. Still hoping to read Nickelson et al. Icaro shares diagram and a pseudo code to describe Preston. 
 
