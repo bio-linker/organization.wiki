@@ -29,7 +29,7 @@ Cons:
 
 ## Use Case 2: Write tools to directly import datasets from Preston
 
-Apache Spark supports writing from binary data formats. One way is to use SparkContext.binaryFiles(...) to get portable byte streams. Another is to implement a custom FileFormat (see ImageFile format) and combine this with ```spark.read.format("your format").load(...)``` . 
+Apache Spark supports writing from binary data formats. One way is to use SparkContext.binaryFiles(...) to get portable byte streams. Another is to implement a custom FileFormat (see ImageFile format [here](https://databricks.com/blog/2018/12/10/introducing-built-in-image-data-source-in-apache-spark-2-4.html)) and combine this with ```spark.read.format("your format").load(...)``` . 
 
 The scala example below is using the binaryFiles to scan across all of Preston's data folder and extract lines the contents of the zip files, calculate the sha256 hashes of each of the lines, and write the result to a parquet file. Also see https://gist.github.com/jhpoelen/f9ae57c2034486971e022beb35c31511#file-calchashes-scala .  
 
