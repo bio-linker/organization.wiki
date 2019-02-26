@@ -7,6 +7,19 @@ Jen still is interested in only occurrence - when, where, what of occurrence. On
 Jen Hammock 
 Encyclopedia of Life / Trait Bank / GUODA
 
+# Shopping List
+from https://github.com/bio-linker/organization/wiki/2019-02-19-Call-Notes 
+
+Steps towards implementing the use case.
+
+1. understand prior work and use case (<--- work on this first, Michael, Icaro)
+2. get data into spark (Icaro, Jorrit)
+3. pre-process all the data optimized for change detection (Michael)
+4. generating the general change list
+5. generate change list based on records of interest previously expressed by users (e.g., the diff)
+6. provide links to access to the general and specific change lists (consider re-using https://gimmefreshdata.github.io ). 
+
+
 # Links
 
  * https://gimmefreshdata.github.io
