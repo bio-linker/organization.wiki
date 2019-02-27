@@ -23,21 +23,37 @@ Jorrit, Jose, Icaro, Michael, Jen Hammock (Encyclopedia of Life, confirmed)
 ## Notes 
 
 Michael, PhD student for Jose - is interested in applying biodiversity data. Being able to make a program/system to detect relationships between datasets. 
+
 Icaro - PhD student for Jose - HuManE project put together human and machine to extract information. Combining machine learning + crowd sourcing. 
+
 Jen - beneficiary of GUODA, use case: connect people with new occurrence data of interest. For instance, notify me of new records related to grasshopper species appearing in Idaho. Another use case: monitor invader detectors, urban early detection, ports of entry, interested in coordinating monitoring newly introduced species. Prototype involved Washington DC area monitoring. Users in general - they all have their own needs, and have data sources in mind. They bring (smallish) data of interest from known entities, e.g., state offices, local non-profits, academic labs . 
+
 Jose - in trying to detect new occurrences, what was the approach used? e.g., new data that was added to existing datasets, or look at changes in the existing versions of the datasets. 
+
 Jen - datasets were added and update on irregular schedules and delta's were calculated. The notification would be triggered that includes any newly detected records that matched their queries. 
+
 Jen - best parts were discovering of new use cases and new datasets when interesting with users. for instance, SciStarter wanted to show data needs to their citiizen science communities by publishing the *queries of interest* as well as the data. Use research queries to connect researchers with citizen scientists. Not only notification of new records, but also notification on queries including records from a specific data source --> data use notification. Citizen science community was quite to show data use to justify their project. Not just limited to citizen scientists. 
+
 Jen - two general areas that were challenging - you have to have enough people looking for data/users to engage in story telling, user interactions: medium to long term goal to allow for this to happen. Another part: technology is hard enough to keep running over a long period of time. 
+
 Jen - based on similar experiences - I'd start on a smaller scale, smaller datasets. The most successful use cases would not have needed GBIF / iDigBio, reducing the dataset from ~1B to 10M. 
+
 Jose - interested in matters related to identifiers. Where there issues with re: identifiers ?
+
 Jen - internal problem involved detecting unique records. 
+
 Jorrit - DwCA - occurrenceId were used as a way to internally detect new records.
+
 Jen - Taxonomic names - any project that aggregates occurrence records has the issue with taxonomic names. Some providers re-use taxonomic identifiers or have other ways to reconsiliate taxonomic names and ids. Taxa are more fluid that occurrence records. No clear taxonomic identification solution/scheme exists. 
+
 Jose - we are interested in relating, of find relationships between, records even though no clear, or no, identifiers exist. Intuitively, relating records without identifiers make sense, and we are finding use cases will help us make this computable and concrete. Show relevance as well as provide insights on replacing/using/dealing with identifiers.
+
 Jen - did you look at Nicky Nickelson's work on following the 'human' contributors to records. Another use case: place names (aka place names, locality)
+
 Jorrit - project GeoLocate deals with locality -> coordinate problem. 
+
 Jen - "cyborg" workflow with having machines asking humans for help make sense
+
 Jose - having a record
 
 Icaro - checked the fresh data site - little confusing - 
