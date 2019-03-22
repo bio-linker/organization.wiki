@@ -30,7 +30,7 @@ Jose - helps one track changes on the same record. Consider curiosity questions 
 
 Jose - re: degree of similarity - consider an list of hashes for each record that are generated from permutation of field values (e.g., hash using only single field value + hash using two field values . . .) . To establish a more continuous of degree of similarity (e.g., yes/no vs. 0.8 similar) 
 
-Michael - from Nicky Nickolsen et al. we know that contributor names  / scientific names are formatted differently. So, more processing is needed (e.g., entity resolution) is needed. A question - When do we look for the duplicates? 
+Michael - from [Nicky Nicolson](https://www.kew.org/science/our-science/people/nicky-nicolson) et al. we know that contributor names  / scientific names are formatted differently. So, more processing is needed (e.g., entity resolution) is needed. A question - When do we look for the duplicates? 
 
 Jorrit - mentioned MinHash as an alternative to calculate a more continuous degree of similarly.  
 
