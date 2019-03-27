@@ -6,7 +6,9 @@ Most of these definitions come straight from “Specimens as research objects: r
   * These are fine as long as they are linked by metadata references
   * Should all have the same record number, event date, and collector name
   * Record metadata is created independently from records for the other duplicate specimens; this leads to divergent record metadata, e.g. classification, species name, type status, georeferences, images
-* **Duplicate records** - refer to the same physical specimen (duplicate or otherwise)
-  * For example, two different versions of the same record are present after data aggregation
+* **Duplicate records** - refer to the same physical specimen (duplicate or otherwise); examples include:
+  1. Two literally identical records
+  1. Two records that are duplicates but are not literally identical (like different versions of a single record)
+  1. Duplicate records that contains overlapping information where one might contain a subset of the other.
 
 Nicolson et al. detect records of duplicate specimens by matching the triple <recordNumber, eventDate, recordedBy>, then determine confidence in the detection by comparing the countryCode, order, and family fields. Only records with 100% confidence (perfect string matches) in these three fields are considered duplicates. The paper does **not** address duplicate records.
