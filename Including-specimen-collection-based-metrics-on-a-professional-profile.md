@@ -3,7 +3,9 @@ Research collections are an important tool for understanding the Earth, its syst
 
 # Points of Contact
 Anne Thessen diatomsRcool annethessen@gmail.com
+
 David Shorthouse
+
 Laure Haak
 
 # Shopping List
