@@ -12,5 +12,7 @@ Laure Haak
 
 # Links
 [RDA/TDWG recommendations](https://www.rd-alliance.org/group/rda-tdwg-metadata-standards-attribution-physical-and-digital-collections-stewardship/outcomes)
+
 [WG RDA webpage](https://www.rd-alliance.org/groups/metadata-standards-attribution-physical-and-digital-collections-stewardship.html)
+
 [TDWG GitHub repo](https://github.com/tdwg/attribution)
