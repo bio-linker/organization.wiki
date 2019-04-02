@@ -1,4 +1,6 @@
-https://en.wikipedia.org/wiki/Record_linkage and entity resolution are well studies areas in computer science. This page aims to capture some existing works in the areas.
+https://en.wikipedia.org/wiki/Record_linkage and entity resolution are well studied areas in computer science. This page aims to capture some existing works in the areas.
+
+# References
 
 Zhang et al. 2018. Scalable Entity Resolution Using Probabilistic Signatures on Parallel Databases. https://arxiv.org/pdf/1712.09691.pdf
 
