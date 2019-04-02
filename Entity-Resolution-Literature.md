@@ -1,0 +1,8 @@
+https://en.wikipedia.org/wiki/Record_linkage and entity resolution are well studies areas in computer science. This page aims to capture some existing works in the areas.
+
+Zhang et al. 2018. Scalable Entity Resolution Using Probabilistic Signatures on Parallel Databases. https://arxiv.org/pdf/1712.09691.pdf
+
+Yun William Yu & Griffin Weber. HyperMinHash: MinHash in LogLog space. (2017)
+Preprint: https://arxiv.org/abs/1710.08436 . Also see https://github.com/yunwilliamyu/hyperminhash and https://www.youtube.com/watch?v=C9yklaqHtME .
+
+http://users.cecs.anu.edu.au/~Peter.Christen/ - 2012. [book]. Data Matching - Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection
