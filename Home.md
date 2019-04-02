@@ -4,17 +4,20 @@
  * [[Guiding-Principles]] 
  * [[preston2spark]] - connecting [Preston](https://preston.guoda.bio) with [Spark](https://spark.apache.org)
 
+## Use Cases
+Specific use cases help define real world challenges and guide the development of methods to help connect and link biodiversity records. 
+
 status | use case 
 --- | --- 
 n/a | [[Use-Case---Template]]  
-*active* | [[Use-Case---FreshData]] 
-| [[Use-Case---Tracking-Specimen-As-Research-Objects]] |
-| [[Use-Case---DataONE]] | 
-| [[Use-Case-Deduplication-of-records-based-on-similarity]] |
-| [[Use-Case---EnvO-Occurrence-and-Elevation]] |
-| [[Use-Case---Genbank-iDigBio]] |
-| [[Use-Case-Identification-of-individuals-for-attribution]] |
-| [[Use-Case---Identifier-Changes-Over-Time]] |
-| [[Use-Case---Infrastructure-Reuse-and-Scaling]] |
-| [[Use-Case---Parasite-Tracker]] |
-| [[Use-Case---Taxonomic-Classification-Validation-using-BOLD-and-Geospatial-Ranges]] |
+active | [[Use-Case---FreshData]] 
+draft | [[Use-Case---Tracking-Specimen-As-Research-Objects]] |
+draft | [[Use-Case---DataONE]] | 
+draft | [[Use-Case-Deduplication-of-records-based-on-similarity]] |
+draft | [[Use-Case---EnvO-Occurrence-and-Elevation]] |
+draft | [[Use-Case---Genbank-iDigBio]] |
+draft | [[Use-Case-Identification-of-individuals-for-attribution]] |
+draft | [[Use-Case---Identifier-Changes-Over-Time]] |
+draft | [[Use-Case---Infrastructure-Reuse-and-Scaling]] |
+draft | [[Use-Case---Parasite-Tracker]] |
+draft | [[Use-Case---Taxonomic-Classification-Validation-using-BOLD-and-Geospatial-Ranges]] |
