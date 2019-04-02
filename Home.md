@@ -2,8 +2,9 @@
  * [[Duplicate-Detection-Definitions]] - what are duplicates?
  * [[dwca-diff]] - how to existing infrastructures detect duplicates in darwin core archives?
  * [[Guiding-Principles]] 
- * [[preston2spark]] - connecting [Preston](https://preston.guoda.bio) with [Spark](https://spark.apache.org)
+ * [[preston2spark]] and [Preston analysis](https://github.com/bio-guoda/preston/blob/master/analysis.md) - biodiversity data exploration and analysis using [Preston](https://preston.guoda.bio), [Spark](https://spark.apache.org) and other tools.
  * [Change Tracker](https://github.com/bio-linker/change_tracker) - a repository of data experiments and infrastructure notes
+ 
 
 ## Use Cases
 Specific use cases help define real world challenges and guide the development of methods to help connect and link biodiversity records. 
