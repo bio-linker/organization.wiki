@@ -8,3 +8,5 @@ Yun William Yu & Griffin Weber. HyperMinHash: MinHash in LogLog space. (2017)
 Preprint: https://arxiv.org/abs/1710.08436 . Also see https://github.com/yunwilliamyu/hyperminhash and https://www.youtube.com/watch?v=C9yklaqHtME .
 
 http://users.cecs.anu.edu.au/~Peter.Christen/ - 2012. [book]. Data Matching - Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection . https://www.springer.com/us/book/9783642311635 .
+
+Peter Christen: Session 1 - Record Linkage Workshop at the ADRC-Scotland, 13 July 2015 https://www.youtube.com/watch?v=DyGonV7A_EY
