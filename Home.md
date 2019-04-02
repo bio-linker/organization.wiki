@@ -4,19 +4,17 @@
  * [[Guiding-Principles]] 
  * [[preston2spark]] - connecting [Preston](https://preston.guoda.bio) with [Spark](https://spark.apache.org)
 
-## Use Cases
-
-name | status 
+status | use case 
 --- | --- 
-[[Use-Case---Template]] | 
-[[Use-Case---FreshData]] | *active*
-[[Use-Case---Tracking-Specimen-As-Research-Objects]] |
-[[Use-Case---DataONE]] | 
-[[Use-Case-Deduplication-of-records-based-on-similarity]] |
-[[Use-Case---EnvO-Occurrence-and-Elevation]] |
-[[Use-Case---Genbank-iDigBio]] |
-[[Use-Case-Identification-of-individuals-for-attribution]] |
-[[Use-Case---Identifier-Changes-Over-Time]] |
-[[Use-Case---Infrastructure-Reuse-and-Scaling]] |
-[[Use-Case---Parasite-Tracker]] |
-[[Use-Case---Taxonomic-Classification-Validation-using-BOLD-and-Geospatial-Ranges]] |
+n/a | [[Use-Case---Template]]  
+*active* | [[Use-Case---FreshData]] 
+| [[Use-Case---Tracking-Specimen-As-Research-Objects]] |
+| [[Use-Case---DataONE]] | 
+| [[Use-Case-Deduplication-of-records-based-on-similarity]] |
+| [[Use-Case---EnvO-Occurrence-and-Elevation]] |
+| [[Use-Case---Genbank-iDigBio]] |
+| [[Use-Case-Identification-of-individuals-for-attribution]] |
+| [[Use-Case---Identifier-Changes-Over-Time]] |
+| [[Use-Case---Infrastructure-Reuse-and-Scaling]] |
+| [[Use-Case---Parasite-Tracker]] |
+| [[Use-Case---Taxonomic-Classification-Validation-using-BOLD-and-Geospatial-Ranges]] |
