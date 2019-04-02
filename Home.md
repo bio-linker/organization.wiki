@@ -1,3 +1,5 @@
+This is an organizational wiki with notes related to [NSF EAGER: Towards the Web of Biodiversity Knowledge: Understanding Data Connectedness to Improve Identifier Practices](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1839201&HistoricalAwards=false). For proposal text, see [eager-identifiers-1839201.pdf](eager-identifiers-1839201.pdf).
+
 ## Methods 
  * [[Duplicate-Detection-Definitions]] - what are duplicates?
  * [[dwca-diff]] - how to existing infrastructures detect duplicates in darwin core archives?
