@@ -4,6 +4,7 @@ previous notes https://github.com/bio-linker/organization/wiki/2019-03-26-Call-N
 02 Apr 2019 13:00 EST (Tue) 
 
 video/voice @ https://appear.in/jhpoelen (retired due to apparent connectivity / bandwidth issues)
+
 video/voice @ [insert Zoom meeting id link] 
 
 notes @ https://pad.carpentries.org/collab 
