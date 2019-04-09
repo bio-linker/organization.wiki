@@ -16,3 +16,5 @@ Laure Haak
 [WG RDA webpage](https://www.rd-alliance.org/groups/metadata-standards-attribution-physical-and-digital-collections-stewardship.html)
 
 [TDWG GitHub repo](https://github.com/tdwg/attribution)
+
+https://docs.google.com/document/d/11ikZN5hGFqqaCdElaqP-K-_xHaLn6SftBHzaWUTKIH4/edit# 
