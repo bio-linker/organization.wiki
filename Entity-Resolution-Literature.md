@@ -10,3 +10,5 @@ Preprint: https://arxiv.org/abs/1710.08436 . Also see https://github.com/yunwill
 http://users.cecs.anu.edu.au/~Peter.Christen/ - 2012. [book]. Data Matching - Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection . https://www.springer.com/us/book/9783642311635 .
 
 Peter Christen: Session 1 - Record Linkage Workshop at the ADRC-Scotland, 13 July 2015 https://www.youtube.com/watch?v=DyGonV7A_EY
+
+Akgün et al. 2018. Using Metric Space Indexing for Complete and Efficient Record Linkage. PAKDD 2018 - The 22nd Pacific-Asia Conference on Knowledge Discovery and Data Mining. https://github.com/digitisingscotland/pakdd2018-metric-linkage/raw/master/akgun2018pakdd-camera-ready.pdf
