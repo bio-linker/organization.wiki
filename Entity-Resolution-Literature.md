@@ -13,5 +13,7 @@ Peter Christen: Session 1 - Record Linkage Workshop at the ADRC-Scotland, 13 Jul
 
 Akgün et al. 2018. Using Metric Space Indexing for Complete and Efficient Record Linkage. PAKDD 2018 - The 22nd Pacific-Asia Conference on Knowledge Discovery and Data Mining. https://github.com/digitisingscotland/pakdd2018-metric-linkage/raw/master/akgun2018pakdd-camera-ready.pdf
 
+Loster, Michael, Felix Naumann, Jan Ehmueller, and Benjamin Feldmann. “Curex: A System For Extracting, Curating, And Exploring Domain-Specific Knowledge Graphs From Text”. In Proceedings of the International Conference on Information and Knowledge Management, 1883-1886. ACM, 2018. Also see https://hpi.de/naumann/projects/data-integration/curex.html .
+
 Bordawekar et al. 2019. Cognitive Database: A Step towards Endowing Relational Databases with Artificial Intelligence Capabilities
 https://arxiv.org/abs/1712.07199
