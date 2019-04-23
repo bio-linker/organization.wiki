@@ -17,3 +17,7 @@ Loster, Michael, Felix Naumann, Jan Ehmueller, and Benjamin Feldmann. “Curex: 
 
 Bordawekar et al. 2019. Cognitive Database: A Step towards Endowing Relational Databases with Artificial Intelligence Capabilities
 https://arxiv.org/abs/1712.07199
+
+https://dlrep.org/ - Engaging diverse experts in record linkage around data and code (Beta) "
+
+https://linkagelibrary.icpsr.umich.edu/linkagelibrary/ - Linkage Library is a place where people can meet and share data and code across disciplines. It is a community and a repository for researchers involved in combining datasets. We invite computer scientists, statisticians, and social, behavioral, economic, and health scientists to deposit code and/or data, and to join the conversation.
