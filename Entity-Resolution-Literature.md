@@ -2,7 +2,9 @@ https://en.wikipedia.org/wiki/Record_linkage and entity resolution are well stud
 
 # References
 
-Zhang et al. 2018. Scalable Entity Resolution Using Probabilistic Signatures on Parallel Databases. https://arxiv.org/pdf/1712.09691.pdf
+Zhang et al. 2018. Scalable Entity Resolution Using Probabilistic Signatures on Parallel Databases. https://arxiv.org/pdf/1712.09691.pdf .
+
+Zhang et al. 2017 "Exploiting Redundancy, Recurrence and Parallelism: How to Link Millions of Addresses with Ten Lines of Code in Ten Minutes" https://mentalmodels4life.files.wordpress.com/2017/07/address_rp.pdf
 
 Yun William Yu & Griffin Weber. HyperMinHash: MinHash in LogLog space. (2017)
 Preprint: https://arxiv.org/abs/1710.08436 . Also see https://github.com/yunwilliamyu/hyperminhash and https://www.youtube.com/watch?v=C9yklaqHtME .
