@@ -12,3 +12,19 @@ A grant writer compiles a list of papers that cited specimen of their collection
 
 3. Downloaded datasets from GBIF contain specimens from many collections and GBIF data publishers. Data publishers are often not specific museums or collections, but aggregations of specimens from multiple collections. An example of this is the Consortium of California Herbaria (https://www.gbif.org/dataset/4fa894f4-b6c6-4ec0-b816-9bb03b3ca106) which publishes specimen data to GBIF from many herbaria throughout California. GBIF tracks which publishers the individual data records come from, but not the individual collections
 
+## Contact / Use Case Author
+
+Katja Seltmann @ Cheadle Center for Biodiversity & Ecological Restoration, University of California, Santa Barbara (UCSB)
+
+## Towards automated tracking of specimen cited in literature. 
+
+See https://gist.github.com/jhpoelen/4415be51bd9193fad87db9e3476b0c00#file-get_cited_gbif_downloads-sh for a bash script that retrieves >> 1 GB worth of download datasets that included at least one occurrence of specified dataset UUID and was cited in literature.
+
+The rough outline is:
+
+1. capture the dataset UUID of interest
+2. for this UUID, retrieve all literature citations using some GBIF API (note that GBIF harvests DataCite-Crossref Event Graph to capture the link between literature and GBIF download query DOIs). 
+3. for each literature citation, retrieve all associated download datasets from GBIF API
+4. for each download dataset, select only occurrence records that include "UCSB" or "CCBER" acronyms.
+
+Seltmann reported that the download records related to dataset with uuid https://gbif.org/dataset/4fa894f4-b6c6-4ec0-b816-9bb03b3ca106 contained over 250GB of data. It appears that the aggregated individual download record archives outsize the total number of source datasets in GBIF. Also note that there's no apparent link to the source archives provided by the institutions. Only the GBIF annotated, aggregated datasets are provided.  
