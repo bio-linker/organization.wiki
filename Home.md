@@ -16,12 +16,13 @@ status | use case
 --- | --- 
 n/a | [[Use-Case---Template]]  
 active | [[Use-Case---FreshData]] 
+active | [[Use-Case---Specimen-Citationed-In-Literature]] 
 draft | [[Use-Case---Tracking-Specimen-As-Research-Objects]] |
 draft | [[Use-Case---DataONE]] | 
-draft | [[Use-Case-Deduplication-of-records-based-on-similarity]] |
+draft | [[Use-Case---Deduplication-of-records-based-on-similarity]] |
 draft | [[Use-Case---EnvO-Occurrence-and-Elevation]] |
 draft | [[Use-Case---Genbank-iDigBio]] |
-draft | [[Use-Case-Identification-of-individuals-for-attribution]] |
+draft | [[Use-Case---Identification-of-individuals-for-attribution]] |
 draft | [[Use-Case---Identifier-Changes-Over-Time]] |
 draft | [[Use-Case---Infrastructure-Reuse-and-Scaling]] |
 draft | [[Use-Case---Parasite-Tracker]] |
