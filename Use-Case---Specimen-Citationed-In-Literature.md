@@ -23,7 +23,7 @@ See https://gist.github.com/jhpoelen/4415be51bd9193fad87db9e3476b0c00#file-get_c
 The rough outline is:
 
 1. capture the dataset UUID of interest
-2. for this UUID, retrieve all literature citations using some GBIF API (note that GBIF harvests DataCite-Crossref Event Graph to capture the link between literature and GBIF download query DOIs). 
+2. for this UUID, retrieve all literature citations using some GBIF API (note that GBIF harvests DataCite API to capture the link between literature and GBIF download query DOIs). 
 3. for each literature citation, retrieve all associated download datasets from GBIF API
 4. for each download dataset, select only occurrence records that include "UCSB" or "CCBER" acronyms.
 
