@@ -17,6 +17,7 @@ status | use case
 n/a | [[Use-Case---Template]]  
 active | [[Use-Case---FreshData]] 
 draft | [[Use-Case---Specimen-Cited-In-Literature]] 
+draft | [[Use-Case---Taxonomic-Names-From-BHL-Text]]
 draft | [[Use-Case---Tracking-Specimen-As-Research-Objects]] |
 draft | [[Use-Case---DataONE]] | 
 draft | [[Use-Case---Deduplication-of-records-based-on-similarity]] |
