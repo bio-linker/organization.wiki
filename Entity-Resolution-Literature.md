@@ -26,4 +26,4 @@ https://linkagelibrary.icpsr.umich.edu/linkagelibrary/ - Linkage Library is a pl
 
 https://www.project-freya.eu/en/blogs/blogs/the-pid-graph - related to DataCite/Crossref Event Graph
 
-https://www.ailab.microsoft.com/vectorsearchexperiment - "vector search" just recently open sourced library using approximate nearest neighbor . How does this overlap with Zhang et al. ? 
+https://www.ailab.microsoft.com/vectorsearchexperiment - "vector search" just recently open sourced library using approximate nearest neighbor . Also see https://github.com/Microsoft/SPTAG . How does this overlap with Zhang et al. ? 
