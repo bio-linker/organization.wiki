@@ -25,3 +25,5 @@ https://dlrep.org/ - Engaging diverse experts in record linkage around data and 
 https://linkagelibrary.icpsr.umich.edu/linkagelibrary/ - Linkage Library is a place where people can meet and share data and code across disciplines. It is a community and a repository for researchers involved in combining datasets. We invite computer scientists, statisticians, and social, behavioral, economic, and health scientists to deposit code and/or data, and to join the conversation.
 
 https://www.project-freya.eu/en/blogs/blogs/the-pid-graph - related to DataCite/Crossref Event Graph
+
+https://www.ailab.microsoft.com/vectorsearchexperiment - "vector search" just recently open sourced library using approximate nearest neighbor . How does this overlap with Zhang et al. ? 
