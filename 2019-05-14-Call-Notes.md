@@ -1,0 +1,368 @@
+previous notes https://github.com/bio-linker/organization/wiki/2019-05-07-Call-Notes 
+
+## Date / Time 
+14 May 2019 13:00 EST (Tue)  
+
+video/voice @ https://ufl.zoom.us/j/893798936 (meeting ID: 893-798-936)
+
+notes @ https://pad.carpentries.org/collab 
+
+## Attendees 
+Jorrit, Jose, Icaro, Michael
+
+ ## Agenda  
+1. previous action items 
+1. share outcome of local meeting between Icaro/Michael/Jose
+1. individual updates
+1. (for 9 April 2019) Seltmann use case: tracking specimen usage via dataset citations in literature.
+1. solicit input for SPNHC 2019 - Jorrit's talk on "To connect is to preserve: on frugal data integration and preservation solutions"
+1. review FreshData use-case shopping list, things to do (see https://github.com/bio-linker/organization/wiki/Use-Case---FreshData )
+1. use case review / short list (see https://github.com/bio-linker/organization/wiki )
+1. May paper topic / schedule 2018-2020 
+1. migration of data observatories to UFL servers (not too urgent)
+
+## Action Items
+1. (Icaro, done) - confirm that HDFS is not used for iDigBio backup  see https://github.com/bio-guoda/guoda-services/issues/10#issuecomment-469849844 . Confirmed!
+1. (Michael, done) attempt some distance metric to identify duplicates, planning to post notes on https://github.com/bio-linker/change_tracker .
+1. (Michael, Icaro, Jorrit, done) - review literature listed on https://github.com/bio-linker/organization/wiki/Entity-Resolution-Literature .
+1. (Michael, Icaro, ongoing) - dig into existing work on fresh data use case
+1. (Icaro, Jorrit, ongoing) - get preston data from preston.guoda.bio (aka deeplinker.bio) into the HDFS cluster for usage in spark
+1. (Michael, blocked) - looks into ways to generate a pre-processed data optimized for change detection (Fresh Data use case) - try to extract data for the more-specific terms from the more-general terms (e.g. get country, etc. from "verbatimLocation") with the aim to create a simularity metric for specific for occurrence location. 
+1. (Matt, Jose will check, ongoing) transfer ownership of deeplinker.bio to ACIS godaddy account 
+1. (Icaro, ongoing) Rsync data from preston.guoda.bio over to preston.acis.ufl.edu - serve this content, change where deeplinker http points to to this server, leave prestion...bio running the crawls for now 
+1. (Icaro, ongoing) explore ways of detecting different fields with different values
+1. (Icaro, ongoing) explore methods to calculate record proximity
+1. (MIchael, ongoing) expand https://github.com/bio-linker/organization/wiki/Duplicate-Detection-Definitions  to include different kinds of duplicate records with real examples. 
+1. Michael - https://www.idigbio.org/portal/records/a41c5580-1208-48da-8c78-f20df02993d7 https://www.idigbio.org/portal/records/56938e5c-8cc7-4bf7-887e-511c09b2c50f  Question - is this a duplicate record or an example of two specimen that physically exists in two separate collections? Michael will ask the contacts listed on the records
+1. (Icaro, Michael) - Implementing the graph algorithm and test it in one term. Use the preston-amazon subset.
+1. (Jorrit) - extract text files from HDFS dwca archives - additionally creating parquet files from the core dwca table. val all_text  = spark.load.text("data/*/*/*.bz2) 
+1.  (Jorrit) - update linkrot, content drift, size figures across networks like DataONE, GBIF, BHL. Extra credit - calculate line-by-line duplication in the networks.
+1. (Jorrit) - apply Zhang et al. to the entire text corpus
+
+## Notes 
+
+Icaro - iDigBio engineering (Nicolas et al.) confirmed that iDigBio data in guoda HDFS is not part of a backup strategy. 
+
+Icaro - I find the Peter Christen workshop records useful - Peter Christen: Session 1 - Record Linkage Workshop at the ADRC-Scotland, 13 July 2015 https://www.youtube.com/watch?v=DyGonV7A_EY 
+
+Jorrit - sync-ed preston.guoda.bio GBIF/iDigBio/BioCASE observatory with guoda HDFS . Took about 5-6 days. Use script at https://gist.github.com/jhpoelen/f0213d6bbbf3af3d8484e2ef6d6a8b81 with a new feature of preston to stream content straight into hdfs via https get requests. 
+
+Icaro - about data up-to-date-ness ~ 3 months old data is ok. 
+
+Icaro - ideas about duplicate detection in https://github.com/bio-linker/change_tracker/blob/1a334d1f55baaf1361cfa268f16ab2ea52f99ea4/GraphCreation.txt . 
+
+## Previous Notes
+
+Jose - on 16 May 2019 Michael will present on Zhang et al. Probabilistic Signatures 1p/3p
+
+Jorrit - would like to join, please share 
+
+Jose - expecting NSF to request a report - need to think about what we'd like to share. ETA ~ June / July. Icaro to share the questions. 
+
+Jose - from local meeting yesterday - review open items - and status update icaro / michael 
+
+Icaro - Nicolas about backup - they need to review the backup strategy. There's two new members in the iDigBio team and they are revisiting the backup strategy. 
+
+Jose - suspects that HDFS is not used for the iDigBio backup strategy. 
+
+Michael - https://www.idigbio.org/portal/records/a41c5580-1208-48da-8c78-f20df02993d7 https://www.idigbio.org/portal/records/56938e5c-8cc7-4bf7-887e-511c09b2c50f  Question - is this a duplicate record or an example of two specimen that physically exists in two separate collections? Found the duplicates by using the idigbio search pages using specific species name and same collection date. 
+
+Jose - find a way to detect duplicate candidates + a way to confirm 
+
+Icaro - Spark GraphX - mount the amazon-preston dataset - how are we going to use the graph? What are the vertices? Do we lose the notion of a record when we move into a graph? E.g., specific scientific name is a node in a graph, when a name is repeated, how do we know that the scientific name is shared across records. How are we going to detect the duplicates? At the moment of creating the graph? Do you have to regenerate the graph on a new duplicate detection method? How to prune or avoid cross-reference all the records?  We could use a limited number of connections, e.g., 10 most similar values, to reduce complexities. We need to keep different graphs: a similarity (inferred connection) graphs, a graph of records with known connections? Basic question - do we need a graph to link records, or can we use a more traditional relational scheme? 
+
+Jorrit - talks a bit about an implementation of Zhang et al. 2018 see https://github.com/bio-guoda/idigbio-spark/blob/4fee3f40e8a914c1469c4aa5f6905976cf8b9f4e/src/test/scala/bio/guoda/preston/spark/ProbabilisticSignatures.scala  .
+
+
+## Previous Notes
+
+Anne - chair of RDA research data alliance working group / we have to come up with recommendations re: attribution meta-data standard / ORCID would be a participant in "blood hound" pilot to try out getting specimen to show up in ORCID profiles / we need identifiers for people and specimens / working with VIVO to add identifiers for activities / working with DwC structures / big problem: *specimen* identifiers / I hope to re-use a method that does not rely on unique specimen identifiers necessarily / 
+
+Jose - how do specimen records identifiers come in? 
+
+Anne - pilot focuses on specimen identifiers, but also relates to activities related to specimen . 
+
+Icaro - main topic is: how to integrate humans and machines to extract information in biological collections. Generate methods that intelligent so that they can ask humans/experts only when needed. EAGER project has relationship with this ~ data science applied to 
+
+Michael - find relationships across records in iDigBio / GBIF to build a graph. Duplicate records specimen. Getting out of this meeting: clearly defined use cases. 
+
+Jorrit - suggests to defined use case and figure out . 
+
+Anne - I wrote down the use case @ https://github.com/bio-linker/organization/wiki/Including-specimen-collection-based-metrics-on-a-professional-profile - might be related to deduplication of records use case -https://docs.google.com/document/d/11ikZN5hGFqqaCdElaqP-K-_xHaLn6SftBHzaWUTKIH4/edit# . Shared activities on a given entity. 
+
+Jose - is there any notion of versioning regarding the entity? From a curation perspective: is the curator of the specimen has an opportunity to change some properties of the specimen, what happens?
+
+Anne - would need more input from collections / curation communities . Transforming an object : transform specimen 1 into specimen 2 as modeled by Prov . Or use an activity to defined an action performed on a specimen. 
+
+Jose - how to capture the case where things are related and/or change without having explicit documentation of activities or transformations of specimen and their records?  
+
+Anne - most data sources have their own identifiers / but they might get messy when aggregators try to incorporate different identification schemes from different sources.
+
+Jose - you mentioned some early adopters? Who are they?
+
+Anne - Providers: "bloodhound" (https://bloodhound-tracker.net) /  Peter Cornwell Data Futures (annotation lists/ collections) / ORCID . Trying to get the pilot worked out before TDWG 2019 . 
+
+Jose - what is the uptake of ORCID in the biocollection community? 
+
+Anne - not sure. . .
+
+Jose - use case included the creation of a specification. Do you imagine each researcher have a repository of curated entities, agents and their activities? 
+
+Anne - whatever software systems that folks are using will keep this information. Many already do, but are not exporting it yet. We are talking to Specify, Arctos, Taxonworks, Symbiota to export this data . Datasets not managed by these software systems, you can keep records in tabular form. 
+
+Jose - the responsibility in keeping track of the activities related to specimen responsibility lies with the curator of the entity. Somehow, aggregators would be able to extract this. A possible question that would be asked is: how can I link my original specimen to derived record that are no longer linked to the original? 
+
+Anne - Collectors and institutions would like to know how their specimens are being used. 
+
+Jose - what is attribution meta-data? 
+
+Anne - Attribution metrics vs usage metrics. Our use case concerns attribution metrics. Other group in RDA is working on provenance.
+
+Jose -  main data integration use case: Resolve entities where identifiers are not readily available. 
+
+Icaro - different institutions assign different identifiers to the same specimen. 
+
+Anne - most folks are throwing up their hands on that problem - another example of the social problem related to unique identifiers. 
+
+Jose - to make the problem actionably - it would be useful to have actual data to work with. How can we access "realistic" data? How can we generate a dataset that mimicks the absense of identifers in actual data. The idigbio and gbif networks work with providers to ensure that minimun identifiers requirements are met. A common problem - different identifiers are assigned to a specific specimen. 
+
+Anne - we'll keep you informed about how the pilot goes. We won't need the entity resolution w/o unique identification.
+
+Jose - feel free to ask questions whenever you'd like. Happy to keep you posted.
+
+<Anne, Jose leave>
+
+Icaro - many records have to few identifying information to reliably detect duplicates. We may need to go back to institutions with these records. 
+
+Jorrit - relates to definition of signatures in Zhang et al. 2018 Scalable Entity Resolution Using Probabilistic Signatures on Parallel Databases . 
+
+Michael - important to calculate the specificity as well as the similarly.
+
+Jorrit - related to recall (able to find what you are looking for) and precision (how good it your detection / linkage/ similarity) . 
+
+Icaro - re: recall / precision - visually label records
+
+Michael - building a ground truth system - how to build a test set?
+
+Icaro - most of the darwin core term are not verbatim, how to get the verbatim data? 
+
+Jorrit - Preston does not used processed data, but goes straight to the original data.
+
+gbif/idigbio do roughly three things:
+1. keeps a registry of RSS feeds or datasets to that point to the host institutions data endpoints (e.g., phonebook)
+2. keeps a giant aggregate "enhanced" or "annotated" dataset of all data for ease of discovery
+3. maintains a portal with all sorts of fancy web ui / searches
+
+Preston only use 1. when crawling. GBIF / iDigBio networks to regularly check-update data endpoint.
+
+Icaro - many records do not have a link (e.g., a url you can click on in a web browser). Some specimen do not have an image. Proposes to implement a process to capture all the different cases of entity resolution: the ones that we know how to handle automatically, and the ones that humans are needed to clarify.
+
+Michael - next step - get duplicate data to evaluate similarly metrics / I'll be busy until meeting start of May. 
+https://github.com/bio-linker/change_tracker/blob/master/similarity_analysis.ipynb
+
+Icaro - shares results on levenshtein and jaccard similarity . I'd like to think about how to generate a graph based on the similarly measures. I'd like to have a way to be able to graph navigate visually or programatically. With this you can better enable humans to make connections / suggestions. Next step - experiment with visualization of similarly. 
+
+Jorrit - spark has some levenshtein implementation -  http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.sql.functions$@levenshtein(l:org.apache.spark.sql.Column,r:org.apache.spark.sql.Column):org.apache.spark.sql.Column
+
+Icaro - shared that he was able to use WordNet with a custom vocabulary (incl. abbreviations / synonyms) to allow for query expansion by including synonyms of search terms. 
+
+## Previous Notes
+
+- Icaro backup strategy is still ongoing.  
+- Michael about distance metrics - notes not yet available online . Used the SequenceMatcher algorithm (https://docs.python.org/2/library/difflib.html) from the difflib library to compare fields between two records. To compare two different records, we need an algorithm for aggregating the calculated similaries of each pair of fields in the records. For now I'm using a simple average. Need to find actual duplicate records to evaluate the algorithm's effectiveness. The SequenceMatcher deals with typos and reordered words well.
+- Icaro - about distance metrics and discusses his notes at https://github.com/bio-linker/change_tracker/blob/master/sim_metrics.ipynb . mentions also probabilistic databases https://en.wikipedia.org/wiki/Probabilistic_database . We need to have a place to put these kinds of record relations once we compute them, see comments in the jupyter notebook for details. Need different comparison methods depending on field type. The notebook includes examples of scientific name that are highly similar. Claims that the technical side is not a problem - I need to figure out how to find a useful representation to satisfy one or more of our use cases.
+- Jose - if you have a similary graph, the complexity of inserting a node should be relatively low. Overall question - how to update the similary graph when new data comes in? Thought: lets postulate that there will always be dirty data, always be duplicates and some researcher would be interested asking from a dataset: give me all the records that are exactly like "this" or have certain degree of similarity. Records that are relevant in some way. Then, the system would be able to say: here are the records with the exactly the same and also there are the records that a similar. Tool to directly support querying dirty data.
+- Jose suggests to review the Zhang et al. 2018. Scalable Entity Resolution Using Probabilistic Signatures on Parallel Databases. https://arxiv.org/pdf/1712.09691.pdf and http://users.cecs.anu.edu.au/~Peter.Christen/ - 2012. [book]. Data Matching - Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection . https://www.springer.com/us/book/9783642311635 . 
+
+
+
+Icaro - in discussion with Nicolas / Jose regarding expanding of the HDFS cluster. Nicolas is going to double check the specs. After that (hopefully) Jose will sign off on the purchase order. Node 11 still has malfunctioning harddisk, needs replacing. 
+
+Michael - setup a spark/ scala / jupyter notebook in amazon cloud
+
+Icaro - creation of network map has been discussed with Nicolas and "new" admin Ron Canepa . 
+
+Jose - how would we contribute to Fresh Data?
+
+Jorrit - processing algorithm Fresh Data reside in https://github.com/bio-guoda/idigbio-spark / guoda computer cluster is used to do the actual execution of the algorithm. 
+
+Jose - Prefer no to be get too much into the details of operating Fresh Data. Focus on methods and algorithms rather than maintaining the Fresh Data prototype. Perhaps we can focus on a specific instance of FreshData's use, .e.g., one instanceof "detect notifications of new occurrence records for specific trait (e.g., body size), taxonomic name strings, geospatial domain, by data source /collection to update checklists, notify publishers of data use." Is it possible to characterize such a case, i.e. what datasets to use, how they are stored/accessed, how they could (alternatively) be used/stored/accessed for more efficient change detection and notification, what is/are to be detected,  etc. ?
+
+Icaro - I've been able to read parquet files, but haven't yet tried a big collection of parquet files in the hdfs cluster
+
+Michael - the content that Icaro added to the preston intro makes the existing diagram easier to understand.
+
+Icaro - I know how to calculate sha256 hashes in spark / dataframes / parquet - but need to come up with the algorithm / method in which the calculation is used to some meaningful performance analysis.
+
+Icaro - has access to all the servers
+
+Jose - I'll ask Matt or contact administrative assistent  about deeplinker.bio guoda.bio .
+
+Jose - what is the spec for the preston data observatory. Suggest to create a new server rather than dig up the old one. 
+
+Jorrit - currently, it runs on a 16GB mem / quad core /  1.5 TB raid disk + unlimited bandwidth. It runs ubuntu 18.04 LTS  oracle java sdk 8, with a vanilla nginx web server to service the deeplinker.bio content from disk.  Periodically runs preston to . An image exists for the preston crawling part, see github.com/bio-guoda/preston/releases .
+
+Michael - shares https://github.com/bio-linker/organization/wiki/Duplicate-Detection-Definitions . 
+
+Icaro - we are trying to detect duplicate records. These duplicate records might point to duplicate specimen. 
+
+Jose - suggest to expand duplicate tracker points with specific real-life examples. E.g., (1) two literally identical records, (2) two records that are duplicates but are not literally identical (like different versions of a single record), (3) duplicate records that contains overlapping information where one might contain a subset of the other.
+
+Jose - discussed using distance metrics (e.g., records with same scientific name, records with another field) - similarity could be distance between a graph or path between in a graph. This similarity metric would be a gradual metric [0..1] rather than {0,1} (same of not same). 
+
+Jose - is it worth detecting literal duplicates? Examples - compare individual field between two records instead of concatenating values of fields as an unstructured strings. In the process of detecting duplicates might be efficient with specific fields rather than all the fields. 
+
+Icaro - share his analysis via https://github.com/bio-linker/change_tracker/blob/master/terms_uniqueness.ipynb - improve way to calculate / show duplicate records / showing which fields are different / experiment with levenstein distance with similarity ~ (1 - normalized levenstein distance) ~ 
+
+Michael - interested in looking at machine algorithms to detect which fields are useful for detecting . For instance, take 200 different fields, turn values into numbers, feed into neural network, and train neural network to determine which specimen the record references
+
+Icaro - sometimes it is difficult to decided whether records are duplicates. Can we involve humans to help decide whether the records are duplicates?
+
+Michael - with a confidence estimate you can measure whether a processing step / method will increase or decrease quality of detecting duplicates. 
+
+Jorrit - will invest time into reading up on methods to detect duplicates. 
+
+Icaro - take Jose's examples 1-3 and show real-life data examples. 
+
+
+## Previous Notes
+
+Jose - catch up / share comments
+
+Icaro - looked at jupyter notebook / some sha256 hashes coding / detect repetition by duplicate sha256 hashes / see https://github.com/bio-linker/change_tracker/blob/77bab673a42e0f9d72b3aa85d6980201f8993fc8/sha256_fields.ipynb / questions - if two records have the same values, are they the same specimen? how to identify identical records without relying on specific identifiers ? These questions connect to our "Fresh Data" use case. 
+
+Jose - helps one track changes on the same record. Consider curiosity questions like: Can we have two records that have different triplets/occurrenceIDs, but are exactly are derived from the same specimen? Or another questions: what is the degree of similarily across all the records? For instance, is there a way to add a second term to a triplet (e.g., name of collector, scientific name) to make the uniqueness of the triplet more robust. What is the definition of identical records? 
+
+Jose - re: degree of similarity - consider an list of hashes for each record that are generated from permutation of field values (e.g., hash using only single field value + hash using two field values . . .) . To establish a more continuous of degree of similarity (e.g., yes/no vs. 0.8 similar) 
+
+Michael - from Nicky Nickolsen et al. we know that contributor names  / scientific names are formatted differently. So, more processing is needed (e.g., entity resolution) is needed. A question - When do we look for the duplicates? 
+
+Jorrit - mentioned MinHash as an alternative to calculate a more continuous degree of similarly.  
+
+Icaro - we need to test our approaches on big scales as we consider similarly algorithm. 
+
+Jorrit - can we define our (sub) goal as finding a suitable similarity algorithm.
+
+Icaro - we need a way to identify one record from the other. 
+
+Jose - suggests to go through the basics of identifiers - unique, immutable and not re-used. Find ways to detect combination of fields that satisfies the properties of identifiers. First compare similar things, then, proceed to find records that talk about similar topics (e.g, record A and record B both discuss Homo sapiens). 
+
+Jorrit - duplicate records are highly similar records. 
+
+Icaro - what are the fundamental terms rather than using "record". Creating identifier to calculate duplicates to see whether records overlap. 
+
+Michael - should we even consider duplicate resolution or identifier generation.
+
+Icaro - next steps - experiment with calculating the uniqueness of indivuals fields as well as uniqueness of combinations of individual fields (first with small dataset, then increase dataset size). Systematic way to detect individual fields, or combination of them fields, that have properties of identifiers. 
+
+Michael - different kinds of records might have different kinds of useful combinations of fields that have properties of identifiers. For instance, dataset A might not have fields that data B uses to for identification purposes. Developed identification methods are/ maybe context specific. 
+
+Icaro - if instutitions follow darwin core specifications, then they have to format values in specific ways (e.g., contributor string specification). iDigBio runs a process to normalize terms to "standardize" field values. 
+
+Jorrit - Should we integrate these field value normalization algorithms into our analysis?
+
+Jorrit - Open question: should we consider aggregated / annotated datasets (e.g., pre-processed iDigBio/GBIF datasets) as well as source data sets?
+
+Michael - am going to look at Fresh Data use case / write up section on definitions 
+
+Icaro - continuing to work on the hardware specs / purchasing and work with vendor to check compatibility. 
+
+Gil et. al 2018. Use of globally unique identifiers (GUIDs) to link herbarium specimen records to physical specimens. https://doi.org/10.1002/aps3.1027
+
+Icaro - about HDFS sizing - https://github.com/bio-linker/change_tracker . https://github.com/bio-linker/change_tracker/commit/56910dd19ae8541d47149ba04b8bde5fcac4f69e#diff-65fe84d6d428a13025b726e1c7372f1d document that includes information about the setup . Conservative sizing estimates (double data) for next two years, ~17 TB of storage needed. Suggesting to look at cloudera or other distributions to make administration easier and more visual. 
+
+Jorrit - suggested consider mesosphere as well as cloudera.  
+
+Icaro - are still working on making it easier to maintain the cluster without having to wait for Nicolas. Prefer to do things independently. 
+
+Michael - regarding duplicate detection - two phases to detect duplicates: first, compare all the records with a little data as possible, fast, but might include false positives. Second phase would be slower, but more accurate: only true positives. Having a distance metric associated to records hashes, so that you can sort by distance metric to discover similar records (nearest neighbor instead of cross-join). Raw data vs feature extraction based distance metric. Helps have homogenous data formats. Experimentation with data is needed to select distance metric. Currently busy with setting up a spark system and getting access to data. 
+
+Icaro - collections are usually divided into separate fields (e.g., entomology, zoology), perhaps we can use that our advantage.
+
+Michael - good idea to generalizability - best to have an algorithm detect fields that indicate . Perhaps think of ways to implement human-machine interaction so that a machine-learning algorithm can aks for human intuition to guide training and classification specifically for duplicate detection.
+
+Jorrit - did a walkthrough of using spark in combination with preston - 
+
+here's a history of the spark-shell commands - 
+
+```
+val someData = spark.read.parquet("data-processed/22/0f/220f6dd60ceba458c9b942e205675773d336ab3b0227e3fc04e7c854c85811ad/core.parquet")  someData.printSchema 
+someData.select("`http://rs.tdwg.org/dwc/terms/kingdom`")  someData.select("`http://rs.tdwg.org/dwc/terms/kingdom`").distinct 
+val uniqueKingdoms = someData.select("`http://rs.tdwg.org/dwc/terms/kingdom`").distinct
+uniqueKingdoms.show(10)
+val allData = spark.read.parquet("data-processed/*/*/*/core.parquet") 
+allData.count 
+val allData = spark.read.option("mergeSchema", "true").parquet("data-processed/*/*/*/core.parquet")
+val mergedData = spark.read.option("mergeSchema", "true").parquet("data-processed/*/*/*/core.parquet") 
+val allData = spark.read.parquet("data-processed/*/*/*/core.parquet")  mergedData.select("`http://rs.tdwg.org/dwc/terms/kingdom`") mergedData.select("`http://rs.tdwg.org/dwc/terms/kingdom`").distinct.show(10)  mergedData.write.parquet("core2.parquet") 
+:quit  
+:history
+```
+
+
+
+## Previous Notes 
+Icaro - Nicolas located nodes 7-11 . Harddisk needs replacing. Need to reconsider configuration of the worker nodes and HDFS / distributed storage. 
+
+Jorrit - suggest to turn off misbehaving node 9. 
+
+Icaro - we should begin to the process in creating spec for storage and compute. Use the growth curve based on previous analysis for the next two years. Storage should be at least 40% free. 
+
+Jorrit - the preston archive at https://preston.guoda.bio . 
+
+Jorrit - added some more data to https://github.com/bio-guoda/preston-amazon . 
+
+Jorrit - how to best format our data for analysis? example of how to select many files in spark https://github.com/bio-guoda/idigbio-spark/blob/a79e7377899a682d1cd5db5501572476b4bc1e5a/src/test/scala/bio/guoda/preston/spark/PrestonUtil.scala#L100 
+
+Jorrit - to load many files in spark, you can do stuff like:
+
+val df = spark.read.parquet.load("data/*/ab/*")
+
+occurrence.txt
+occurrence.tsv
+occurrence.tab (names + locations + time etc)
+taxa.tsv (names only)
+meta.xml references the other files
+
+Jorrit - how to make the preston data more easy to access? 
+
+Icaro - in order to get started, we need a single file with data in it. Later, we can use fancy spark features  / code to do schema merging on all the files. We need to have a single, unified view on all the data. 
+
+Michael - suggest to order the columns by alphabetical order when multiple columns are used. Two levels of search to detect uniqueness of records - a cheap and more expensive. Cheap: prioritize the ones that we expect to be more unique (e.g., record number, collector id). Promising columns can be selected using some statistic. 
+
+Michael, PhD student for Jose - is interested in applying biodiversity data. Being able to make a program/system to detect relationships between datasets. 
+Icaro - PhD student for Jose - HuManE project put together human and machine to extract information. Combining machine learning + crowd sourcing. 
+Jen - beneficiary of GUODA, use case: connect people with new occurrence data of interest. For instance, notify me of new records related to grasshopper species appearing in Idaho. Another use case: monitor invader detectors, urban early detection, ports of entry, interested in coordinating monitoring newly introduced species. Prototype involved Washington DC area monitoring. Users in general - they all have their own needs, and have data sources in mind. They bring (smallish) data of interest from known entities, e.g., state offices, local non-profits, academic labs . 
+Jose - in trying to detect new occurrences, what was the approach used? e.g., new data that was added to existing datasets, or look at changes in the existing versions of the datasets. 
+Jen - datasets were added and update on irregular schedules and delta's were calculated. The notification would be triggered that includes any newly detected records that matched their queries. 
+Jen - best parts were discovering of new use cases and new datasets when interesting with users. for instance, SciStarter wanted to show data needs to their citiizen science communities by publishing the *queries of interest* as well as the data. Use research queries to connect researchers with citizen scientists. Not only notification of new records, but also notification on queries including records from a specific data source --> data use notification. Citizen science community was quite to show data use to justify their project. Not just limited to citizen scientists. 
+Jen - two general areas that were challenging - you have to have enough people looking for data/users to engage in story telling, user interactions: medium to long term goal to allow for this to happen. Another part: technology is hard enough to keep running over a long period of time. 
+Jen - based on similar experiences - I'd start on a smaller scale, smaller datasets. The most successful use cases would not have needed GBIF / iDigBio, reducing the dataset from ~1B to 10M. 
+Jose - interested in matters related to identifiers. Where there issues with re: identifiers ?
+Jen - internal problem involved detecting unique records. 
+Jorrit - DwCA - occurrenceId were used as a way to internally detect new records.
+Jen - Taxonomic names - any project that aggregates occurrence records has the issue with taxonomic names. Some providers re-use taxonomic identifiers or have other ways to reconsiliate taxonomic names and ids. Taxa are more fluid that occurrence records. No clear taxonomic identification solution/scheme exists. 
+Jose - we are interested in relating, of find relationships between, records even though no clear, or no, identifiers exist. Intuitively, relating records without identifiers make sense, and we are finding use cases will help us make this computable and concrete. Show relevance as well as provide insights on replacing/using/dealing with identifiers.
+Jen - did you look at Nicky Nickelson's work on following the 'human' contributors to records. Another use case: place names (aka place names, locality)
+Jorrit - project GeoLocate deals with locality -> coordinate problem. 
+Jen - "cyborg" workflow with having machines asking humans for help make sense
+Jose - having a record
+
+Icaro - checked the fresh data site - little confusing - 
+
+Icaro - cannot run queries on the cluster, contacted Nicolas about it. 
+
+Icaro - checked the sha256 hash libraries - easy to use the library. I want to try with the "real" data. Need access to representative dataset . Checked Nicky's paper : what is the criteria they used to detect duplicates: collector, eventDate, recordNumber that the collector assigned. They selected the data that had all these fields defined, leaving all those without collector, eventData, recordNumber. So, the deduplication method does not work generally. Similar to the idea selecting some fields to help generate a unique identifier. An idea would be to experiment with which fields would unique identity specific records. Nicky paper - definition duplicate is related to the specimen sampled in the field, not the record. 
+
+Michael - looked into the use cases, GUODA, no roadblock . 
+
+Icaro - I like working with TSV files - easy to import into Python data frames. 
+
+Jorrit - create sub-set of data
+
+Michael - with sample data I can get familiar with data and processing technique. 
+
+Icaco - with sample data I can create a python script to create hashes from several fields. Check which fields are the best indicators of uniqueness. 
+
+
+
