@@ -12,3 +12,8 @@ Most of these definitions come straight from “Specimens as research objects: r
   1. Duplicate records that contains overlapping information where one might contain a subset of the other.
 
 Nicolson et al. detect records of duplicate specimens by matching the triple <recordNumber, eventDate, recordedBy>, then determine confidence in the detection by comparing the countryCode, order, and family fields. Only records with 100% confidence (perfect string matches) in these three fields are considered duplicates. The paper does **not** address duplicate records.
+
+An example of related records:
+  1. http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7862724
+  2. http://swbiodiversity.org/seinet/collections/individual/index.php?occid=13184287
+  3. http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7254368
