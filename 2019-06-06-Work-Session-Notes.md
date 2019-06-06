@@ -9,7 +9,7 @@ notes @ https://pad.carpentries.org/eager-workshop
 Jorrit, Icaro, Michael
 
 ## Summary
-We walked through several methods of using Preston to find the raw data for three occurrence records listed on SEINet (see http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7862724). The exact steps we followed can be traced in the Notes section below. We were able to find the records associated with institutions (ASC and MNA) but could not find the third record, which in SEINet is listed under "General Research Observations (SEINet)" rather than a specific institution. If we convert the Preston data into parquet format, we should be able to search for the third record by searching for its record ID.
+We walked through several methods of using Preston to find the raw data for three occurrence records listed on SEINet (see http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7862724; more details at [[Duplicate Detection Definitions]]). The exact steps we followed can be traced in the Notes section below. We were able to find the records associated with institutions (ASC and MNA) but could not find the third record, which in SEINet is listed under "General Research Observations (SEINet)" rather than a specific institution. If we convert the Preston data into parquet format, we should be able to search for the third record by searching for its record ID.
 
 ## Next Steps
 1. UFL should get access to all data. 
