@@ -1,7 +1,7 @@
 ## Date / Time 
 14 June 2019 13:00 EST (Fri)  
 
-video/voice @ https://ufl.zoom.us/j/9684605780 (meeting ID: 968-460-5780)
+video/voice @ https://ufl.zoom.us/j/389577723 (meeting ID: 389-577-723)
 
 notes @ https://pad.carpentries.org/eager-workshop
 
