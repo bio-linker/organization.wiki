@@ -1,7 +1,7 @@
-previous notes https://github.com/bio-linker/organization/wiki/2019-06-25-Call-Notes 
+previous notes https://github.com/bio-linker/organization/wiki/2019-07-02-Call-Notes 
 
 ## Date / Time 
-2 July 2019 13:00 EST (Tue)  
+9 July 2019 13:00 EST (Tue)  
 
 video/voice @ https://ufl.zoom.us/j/389577723 (meeting ID: 389-577-723)
 
@@ -13,7 +13,7 @@ Jorrit, Jose, Icaro (absent), Michael
  ## Agenda  
 1. individual updates
 1. previous action items 
-1. NSF EAGER Report Discussion (next time)
+1. NSF EAGER Report Discussion
 1. Paper abstract - datarot / content drift in networks (Michael)
 1. Discuss, clarify, re-iterate preston server, deeplinker.bio strategy (all)
 1. Discuss virtual specimen idea re: https://biss.pensoft.net/article/37033/ . 
@@ -671,5 +671,6 @@ Jorrit - create sub-set of data
 Michael - with sample data I can get familiar with data and processing technique. 
 
 Icaco - with sample data I can create a python script to create hashes from several fields. Check which fields are the best indicators of uniqueness. 
+
 
 
