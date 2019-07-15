@@ -8,7 +8,7 @@ video/voice @ https://ufl.zoom.us/j/389577723 (meeting ID: 389-577-723)
 notes @ https://pad.carpentries.org/collab 
 
 ## Attendees 
-Jorrit, Jose, Icaro (absent), Michael
+Jorrit, Jose (absent), Icaro (absent), Michael
 
  ## Agenda  
 1. individual updates
@@ -43,6 +43,12 @@ Jorrit, Jose, Icaro (absent), Michael
 1. (all, ongoing) - revisit hardware needs for our data analysis / storage work
 
 ## Notes
+
+(short update meeting with Michael / Jorrit)
+
+
+
+## Previous Notes
 
 Jose - project report is due in 90 days. Action item for next meeting.
 
