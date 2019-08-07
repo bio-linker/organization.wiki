@@ -32,7 +32,7 @@ Jorrit, Jose, Icaro, Michael
 1. (Michael, ongoing) - write title + abstract for paper on data access in biodiversity data networks - 
 1. (all, ongoing) - revisit hardware needs for our data analysis / storage work
 
-## 
+## Notes
 
 Jose - Matt came to ACIS and worked with Dina on domain migration. 
 
