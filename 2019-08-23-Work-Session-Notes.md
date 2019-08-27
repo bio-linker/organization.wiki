@@ -1,9 +1,9 @@
-## Worksession 23 August 2019 
+# Worksession 23 August 2019 
 
 13:00 EST
 Michael, Icaro, Jorrit, Parth (left at some point)
 
-Agenda: 
+## Agenda
 
 (Michael) look into anomalous crawls
 (Icaro) need to try the id generation for names, related to https://github.com/bio-guoda/guoda-services/issues/76
@@ -12,7 +12,7 @@ Agenda:
 (Jorrit) understand whether there's anything we can do to help make it easier to others (or our futures selves) to get started with our datasets and research questions.
 (Michael) give context to current status of NSF report writing
 
-Notes
+## Notes
 
 About Iid generation - 
 
