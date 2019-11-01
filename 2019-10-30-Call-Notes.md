@@ -1,0 +1,1036 @@
+Welcome to The Carpentries Etherpad!
+
+This pad is synchronized as you type, so that everyone viewing this page sees the same text. This allows you to collaborate seamlessly on documents.
+
+Use of this service is restricted to members of the Software Carpentry and Data Carpentry community; this is not for general purpose use (for that, try etherpad.wikimedia.org).
+
+Users are expected to follow our code of conduct: https://docs.carpentries.org/topic_folders/policies/code-of-conduct.html
+
+All content is publicly available under the Creative Commons Attribution License: https://creativecommons.org/licenses/by/4.0/
+
+previous notes https://github.com/bio-linker/organization/wiki/2019-10-17-Call-Notes 
+
+## Date / Time 
+30 Oct 2019 13:00 EST (Tue)  
+
+video/voice @ https://ufl.zoom.us/j/389577723 (meeting ID: 389-577-723)
+
+notes @ https://pad.carpentries.org/collab 
+
+## Attendees 
+Jorrit, Jose, Icaro (absent), Michael, Parth (absent)
+
+ ## Agenda  
+1. previous action items 
+1. Review Linkrot Paper Drift  - https://docs.google.com/document/d/1_m78TDlU2ulDZruH3mcI1ApcDQv8qbPePviCM3lbxbI/edit
+1. Infrastructure update (e.g., DwC-A corpus, Preston observatories, performance, deeplinker domain migration)
+1. Campaign around Biodiversity Next (all) 
+1. Word2Vec progress (Michael)
+1. migration of data observatories to UFL servers (not too urgent)
+1. What's Parth been up to?
+1. https://linker.bio instead of https://deeplinker.bio
+
+## Action Items
+1. (Icaro, ongoing) explore ways of detecting different fields with different values
+1. (Icaro, Michael, ongoing) - Implementing the graph algorithm and test it in one term. Use the preston-amazon subset.
+1. (Jose) - propose alternate note taking method
+1.  (Jorrit, Michael, ongoing) - update linkrot, content drift, size figures across networks like DataONE, GBIF, BHL. Extra credit - calculate line-by-line duplication in the networks (definitely part of paper!)
+1. (Jorrit, ongoing) - apply Zhang et al. to the entire text corpus 
+1. (Michael, ongoing) - come up with paper title
+1. (Michael, ongoing) - write paper outline / one section for each abstract paragraph
+1. (Michael, ongoing) - work with Ron to mount nfs share -- https://github.com/bio-guoda/guoda-services/issues/80
+1. (Icaro, ongoing) - ask Ron about node 11. 
+1. (Michael) - modify parquet generation script to only generate parquet for and upload new files to HDFS
+1. (Jorrit) - prepare first draft of introduction with literature references
+1. (Jorrit, done) - add travis badge for idigbio-spark project
+
+# Notes
+
+Jose - suggests to include a section on FAIR, brings up concerns about DOIs
+
+Jorrit - suggest to drop referencing DOIs. 
+
+Michael - 
+
+Jose - suggests to elaborate on DOIs in the discussions . Use of hashes can be complementary of DOIs .
+
+Michael - need to specify the context that we 
+
+Jose - using hashes as identifiers increases reliability, suggest to include ideas to help measure the reliability of the DOIs. 
+
+Jorrit - Need to include current DOIs Handle best practices for DOI registrants . 
+
+Jose - explain what extra the observatories provide to help make data references more reliable.
+
+Jose - Read and reference the paper "Toward Unique Identifiers" -- https://ieeexplore.ieee.org/abstract/document/771073/
+
+Jose - 
+
+
+
+# Previous Notes
+
+Jorrit - Plazi folks use the term "query DOIs"
+
+Jorrit - maybe Preston observatories make more sense at the data provider level? A selling point -- institutions can still host their data, but it can also be duplicated across external repositories. Use words like "publications" and "inventories" instead of "immutable objects"
+
+Jorrit - GBIF etc. already list the hash but do not allow searches by hash
+
+Michael - On the Availability and Stability of Biodiversity Datasets --> Toward ...
+
+# Notes
+
+https://uflorida-my.sharepoint.com/:w:/g/personal/mielliott_ufl_edu/ESPE2DedUOlLi8szpWaAktMBYbT9dq_cO5dlwqgI2flKYQ?e=rti6AL
+
+Michael reads draft outloud.
+
+Jose: BioCASe / iDigBio / GBIF figures look the same. 
+
+Jose: general comments:  last figure: I cannot visually (all observed figures) what are the step functions in the URLs?
+
+Michael: time scales are different for preceding figures: the steps can be explained by addition of DataONE and BHL observatories.
+
+Jose: suggest to use same scales so that you can visually compare the figure
+
+Jose: 1. suggest to tighten our claims. E.g., title suggests preservation. Should include referencing and citing and uniquely identification 2. our big deal is preservation is facilitated by using content-based identification. 
+
+requirements / conditions for preservation
+1. hash based identifiers ( )
+2. long-lived stable robust repository (to store data) 
+3. using well-known repository (should exists)
+
+for the citing:
+1. not only availibility of identifiers that remains unique
+2. not just preservation of underlying data 
+3. social buy-in / adoption (this might not be easy)
+
+Suggestion to use "uniquely identify" instead of "cite": "we propose a key element needed to reliably reference / cite datasets". 
+
+Speaking about inventories: periodic automatic ok, "systematic" superfluous
+
+About statistics: expectation: linkrot/ content drift increases over time. Do we have a sense for the rate of linkrot / content drift ? Perhaps make an extrapolation: at this rate . . . in 20 years we'll expect . . . 
+
+Linkrot - not just failure of server, but also related to network failures, ssl certificate expiration, IP-based blocked, 
+
+"much needed and necessary method for referencing . . ."  --> one of the other . 
+ 
+unstable / very unstable --> do we need the very? 
+
+preservation -> the need for at least one repository with a stable well-known access point. 
+
+include a reference a preston and elaborate al little on how to establish repositories. 
+
+about organization of the paper: 2 claims: (1) we have a problem and (2) we have a solution . Suggest to add a section on the solution. E.g., "*identification* of data" / uniquely referencing other section: "leveraging hash-based identification for preservation." . Solution for unique referencing and preservation . 
+
+Suggestion to characterize our obervatories as a solution and apply same metrics to compare to other networks. 
+
+Jorrit: suggest to include abandoned URLs in the figure 1. 
+
+Jose: related to examples: suggest to use a example from iDigBio. Or alternative, this reference could have been any reference because this is an wide spread issue. 
+
+Jorrit: ensure to describe GBIF etc. as data registries. 
+
+Jorrit: URL Health ->  URL reliability
+
+Jorrit: an error page is also a content. We only observed HTTP 200 OK content, including redirected ones.
+
+Jorrit: not opaque identifiers --> but location-based identifiers / not transparent identifiers, but content-based identifiers. 
+
+ 
+
+# Previous Notes
+
+Michael - helped Parth get exposed to inner workings of our provenance logs.
+
+Michael - citations guidelines https://github.com/bio-guoda/preston#generating-citations . how to find these prov and datahashes? 
+
+Jorrit - https://github.com/bio-guoda/preston#finding-copies-with-hash-archiveorg / datacite.org / https://search.datacite.org ~ free text search on exact hash / the nice qualities about these hashes is that their are unique and can be easily indexed.  For instance https://search.datacite.org/works?query=2a5de79372318317a382ea9a2cef069780b852b01210ef59e06b640a3539cb5a lists all published Preston dataset graphs indexed through Zenodo.
+
+Michael - I can't find the example reference's hashes in datacite.org!
+  - Example reference form Preston wiki
+  - Levatich T, Padilla F (2017). EOD - eBird Observation Dataset. Cornell Lab of Ornithology. Occurrence dataset hash://sha256/29d30b566f924355a383b13cd48c3aa239d42cba0a55f4ccfc2930289b88b43c accessed at http://ebirddata.ornith.cornell.edu/downloads/gbiff/dwca-1.0.zip at 2018-09-02 with provenance hash://sha256/b83cf099449dae3f633af618b19d05013953e7a1d7d97bc5ac01afd7bd9abe5d .
+
+Jorrit - when searching for b83 in history, found:
+
+$ preston history | grep b83 <hash://sha256/b83cf099449dae3f633af618b19d05013953e7a1d7d97bc5ac01afd7bd9abe5d> <http://purl.org/pav/previousVersion> <hash://sha256/c253a5311a20c2fc082bf9bac87a1ec5eb6e4e51ff936e7be20c29c8e77dee55> . <hash://sha256/7efdea9263e57605d2d2d8b79ccd26a55743123d0c974140c72c8c1cfc679b93> <http://purl.org/pav/previousVersion> <hash://sha256/b83cf099449dae3f633af618b19d05013953e7a1d7d97bc5ac01afd7bd9abe5d> .
+
+Jorrit - now provenance logs are also indexed by hash-archive.org . For example:https://deeplinker.bio/09574d9c1330c2b1bec9b7bf3a55ab9273bedbfed78affd70a058a1a25e052d2
+
+Michael - am focussing on creating figures next and patching the qualified generations for older provenance logs
+
+Michael - used vector space models to find similarities across a set of documents. ~22,000 news articles, created index that assigned differents to each the in articles; the weights were calculated using tf-idf 
+Book - https://nlp.stanford.edu/IR-book/
+
+Jorrit - question about archiving, publishing and retrieving:
+
+1. What is standard layout of a zenodo compatible publication? constraints are: quota (50GB, per single publication, sum of all file sizes in publication), no folder, just files (no hierarchy), a smart README facilitates discovery.
+
+For previous DataONE pubs - hashes where grouped by a 2 hex hash prefix and tar-gzipped into 256 seperate files. Design motivation - parallel access, spread content across smaller files (no one big ass file), facilitate lookup: preston remote features checks for content in preston tarballs based on hash prefix. 
+
+2. How to distribute content across Zenodo publications to conform to quota?
+
+a. split prov from data, keep data elsewhere (deeplinker.bio) 
+b. same, but publish data in separate publications (how to partition?)
+c. keep crawls together prov+data, split when needed across pubs (how to split?, how to avoid duplication of data across versions of a specific data observatory?)
+
+3. For a specific data observatory are new pubs a new versions or are more like "volumes" of journal, so no version, but entirely new publication. How do you logically group or connect these data publications. Keywords? Publisher? Community "preston gbif archiving fan club".
+
+
+1. When a provenance log is created, the full provenance "preston ls" and its indexes are republished to a new publication
+--> every crawl is associated with a full snapshot of the provenance at the time of the crawl was completed
+--> every crawl knows which crawls came before it
+In the provenance, every hash has a "wasGeneratedBy" that points to the crawl that first generated it
+--> so if we can know the location of the published provenance associated with a crawl, and that provenance is associated with a set of new data produced by the crawl, we can say
+--> If I want to find hashA
+     - the prov will say "hashA was generated by crawlT"
+     - crawlT produced provT
+     - provT is associated with dataT
+     - therefore dataT contains hashA
+
+archive a1 first seen by prov p1
+
+prov pubs contain:
+1. README with prov, provindex hashes 
+2. flat list of prov and provindex files
+
+data pubs contain:
+1. README with generating prov + provindex hashes + list of data hashes (or use some kind of bloom filter) + considering shortning the hash to 10-14.
+2. flat list of provindex files?
+3. tar balled partitioned (complete/incomplete collection of) data files first found in prov / provindexes
+
+how to merge / split? ~ 40 provenance logs now.
+
+Jorrit: Re: ebird related provenance hash now indexed through hash-archive.org - https://hash-archive.org/sources/hash://sha256/b83cf099449dae3f633af618b19d05013953e7a1d7d97bc5ac01afd7bd9abe5d
+
+# Previous Notes
+
+1. 
+
+Jorrit - if https URLs are used it assumes that the server that provides access to the referneced datasets keeps their SSL certificates up to date; also assumed that the client as added the root certificate to their trusted certificates. Old browsers might not be able to access content through https -- also affects Java (aka Preston); Java has its own authority for trusted URLs -- this was preventing Preston from accessing some servers. It could throw off our Link Rot counts!
+
+Jorrit - started OBIS and ALA observatories
+
+Parth - looking into collecting Preston logs to document the different logging formats for past downloads so that we can properly retroactively create qualifiedGenerations
+
+Jorrit - open an issue in idigbio-spark about dwca2parquet (in prestonUtil) unzipping/etc. files that have already been processed (the core.parquets are fine) -- https://github.com/bio-guoda/preston-scripts/blob/master/dwca2parquet.sh
+
+Jorrit - Preston's Readme shows a method for citing Preston observed datasets
+https://github.com/bio-guoda/preston#generating-citations
+
+# Previous Notes
+
+Jorrit - HDFS issues may be due to compute nodes and HDFS nodes sharing the same node; e.g. HDFS uses the disk space needed to run the compute nodes, then those compute jobs are killed. It might be due to unequally distributed data in HDFS.
+
+Jorrit - Can't do much with applying Zhang et al to the entire text corpus since HDFS/Spark is having issues. Making progress on infrastructure issues see https://github.com/bio-guoda/guoda-services/issues/77 .
+
+Michael - Paper defining "Reference Rot" as the combination of "Link Rot" and "Content Drift" -- https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0115253#pone.0115253-Hiberlink1 . The "first" article eference on link rot is no longer available.
+
+Jorrit - "graceful retirement" ~ removal of reference from a collection of urls (e.g., registries)
+
+Michael - usage of registries makes the topic "less" generation. 
+
+Jorrit - should we start monitoring retired URLs? (for the purpose of understanding the behavior of gracefully retired URLs)
+
+Michael - maybe, if it supports the narrative of the paper, we could just query every no-longer-tracked URL to see if it's no longer active or provides the same or different content
+
+Parth - familiarizing with Preston; analyzing download logs; 
+
+Jorrit - added OBIS and ALA as network "seed" - adding functionality to crawl these networks. https://github.com/AtlasOfLivingAustralia/biocache-store/issues/272 . Have yet to release preston version with ALA support
+
+Jorrit - network seed . "preson seeds" . "preston track -u https://obis.org"
+
+Michael - suggests to keep ALA and OBIS separate. 
+
+Jorrit - see seed default https://github.com/bio-guoda/preston/blob/master/src/main/java/bio/guoda/preston/cmd/CmdUpdate.java
+
+Jorrit - DataONE first log at https://deeplinker.bio/8c67e0741d1c90db54740e08d2e39d91dfd73566ea69c1f2da0d9ab9780a9a9f also archived @ Zenodo and Internet archive
+
+Michael - how do you combine existing preston observatories ? See https://github.com/bio-guoda/preston/issues/8 . See also https://github.com/bio-guoda/preston/blob/master/architecture.md#simplified-hexastore 
+
+Jorrit - here's how to setup a data observatory: https://github.com/bio-guoda/preston#running-periodically .
+
+Jose shared by email that the NSF report was approved.
+
+## Previous Notes
+
+Michael: short overview of NSF report writing
+
+Michael: about the paper - hoping to spend a day of week on it. Am currently working on the methods section, and need help with the literature research and results sections. 
+
+Michael: mention numbers from related works content drift / link rot + then relate these numbers to biodiversity networks to support that content drift / link exists.
+
+Michael: have an outline with all the sections with main points to be made. 
+
+Jorrit: suggests to publish all of the dwca archives elsewhere. 
+
+Michael: committing to sharing a draft of (very annotated) outline with bullet points.
+
+Jose: Icaro is going to be working on other things.
+
+Jorrit: infrastructure issues are https://github.com/bio-guoda/guoda-services/issues . Specific to HDFS outage: https://github.com/bio-guoda/guoda-services/issues/77 . 
+
+Jose: lets wait for Ron on resolution. Consider building a new system from scratch. 
+
+Jose: when writing the report, I noticed that the Zenodo doi's could not be resolved within the reporting system. Suggest to deposit data into NSF supported public access repository.  
+
+Jorrit / Jose / Michael: decided to finish paper by end of Sept and submit to suggested journal. 
+
+## Previous notes
+
+Jorrit - related to claims made in the NSF Report - suggest to use anecdotal evidence / examples in https://github.com/bio-guoda/preston/blob/master/analysis.md . See also https://github.com/bio-guoda/preston#compare-versions . 
+
+All - we are aiming for a final draft of the NSF report next meeting, 3 September 2019.
+
+Jose - NSF just changed their requirements related to paper - will include this in the draft comments. See related email including "Changes have been made to the process for including publications in your project report in order to satisfy the Public Access requirement." 
+
+Jorrit - thinking of making a new Preston release. Was wondering which features should go in? qualifedGeneration and version (optional). 
+
+Jorrit - what to do with the reprocessing to include the qualifiedGeneration of previous crawls. 
+
+Michael - suggest to reprocess older logs and derived qualifiedGeneration from it. 
+
+Jorrit - given the older provenance logs, you can generate only the "missing" qualitiefGeneration statement and append those to the existing log(s). So, the version history of the preston archive would include a non-crawl log that appends the needed qualifiedGeneration statements of the older logs. Please see https://docs.oracle.com/javase/7/docs/api/java/util/UUID.html for inspiration on generating uuids for the re-process events. 
+
+example of reprocess:
+
+```
+$ echo -e "<bla> <bla> <bla> ." | preston process 
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#SoftwareAgent> . 
+<https://preston.guoda.bio> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Agent> . 
+<https://preston.guoda.bio> <http://purl.org/dc/terms/description> "Preston is a software program that finds, archives and provides access to biodiversity datasets."@en . 
+<4f9a0b05-f757-463b-bd89-95f0d67ccfff> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Activity> . 
+<4f9a0b05-f757-463b-bd89-95f0d67ccfff> <http://purl.org/dc/terms/description> "An event that (re-) processes existing biodiversity datasets graphs and their provenance."@en . 
+<4f9a0b05-f757-463b-bd89-95f0d67ccfff> <http://www.w3.org/ns/prov#startedAtTime> "2019-08-27T18:36:19.331Z"^^<http://www.w3.org/2001/XMLSchema#dateTime> . 
+<4f9a0b05-f757-463b-bd89-95f0d67ccfff> <http://www.w3.org/ns/prov#wasStartedBy> <https://preston.guoda.bio> . 
+<0659a54f-b713-4f86-a917-5be166a14110> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> . 
+<0659a54f-b713-4f86-a917-5be166a14110> <http://purl.org/dc/terms/description> "A biodiversity dataset graph archive."@en .
+<hash://sha256/f25f8c8c3aa93206c927d820bdb7a59c3a50dcf9b2fc26b31eaa89ce2b1b6317> <http://www.w3.org/ns/prov#usedBy> <4f9a0b05-f757-463b-bd89-95f0d67ccfff> . 
+<bla> <bla> <bla> .
+```
+
+Jorrit - suggest to review the program for biodiversity next and glance of the "infrastructure" themed sessions to get a sense for the status quo. https://biodiversitynext.org . 
+
+## Previous Notes
+
+Jose - Deeplinker.bio domain is now managed by ACIS. Main contact: Ron. 
+
+Icaro - detecting different field with different values took too long, stopped the job after two hours. I decided to change the method - creating an index for unique field values and create a unique identifiers for individual rows. With the iDigBio datasets there's a uuid column, no need to create a row identifier. Each column occupies ~5-6 GB data. Now taking many columns, grouping rows by columns to find duplicates. Deciding what columns to use for detecting duplicates. We have the iDigBio folks locally, so we might be easier to figure out potential duplicates. 
+
+Jorrit - here's an existing page https://github.com/bio-linker/organization/wiki/dwca-diff that describes how gbif / idigbio detect existing/new records. 
+
+Michael - wrote a new version of the abstract - 
+
+Jose - abstract looks fine, proceed to the next phase of writing the paper.
+
+Michael - planning to finish the graphs, create paper outline, research prior work
+
+Jose - about the title - suggest to use terms like: stable datasets.
+
+Jose - is it possible to group the % linkrot / content drift by data aggregation network? We should be sensitive to making sure that we capture the order of magnitudes of number of datasets. % are not necessary enough to get a good of sense of the "quality" of the network. Include size of the URL "population". 
+
+Michael - am going to start with the result section. Any suggestions?
+
+Jose - introduction / problem description / proposed approach / valuation of result - suggest to write as much as you can about each one. Provide a low-hanging fruit / brain dump rather than complete final version. 
+
+Jorrit - which journal to submit to?
+
+Jose - suggesting Bioscience journal. https://academic.oup.com/bioscience 
+
+Jorrit - suggest to Michael to check author guidelines for the journal.
+
+Michael - what is up with the Jenkins server? 
+
+Jorrit - not sure, I think Ron is working on it, not sure when it supposed to be back up. 
+
+Michael - about the NSF EAGER Report - 
+
+Michael - We need to look into reason for the many changed content in 2019-02 and the lack of crawling of URLS in 2019-03 . Thinking of splitting the changed content into "new url, new content" vs "existing url, different content". Idea to give URL its own fixed Y coordinate. Perhaps order by domain name to make it easier to see the life history of a URL. 
+
+Icaro - node 6 was fixed, not sure whether the node is now active in the cluster. Node 11 still down. Personally, I would like to have different software on the machines to make it easier. This takes time, and we don't need to urgently. What we can do is recovering the node 11, and move on different software when needed. 
+
+## Previous Notes
+
+Jose - Matt came to ACIS and worked with Dina on domain migration. 
+
+Icaro - tried to work on the entire datasets, I had problems with the cluster. We found that mesos06 was in read-only mode, tried to restart machine, required disk check. Manual work is needed to finish rebuilding the mesos06 - suspect to have to replace the hard disk. Need to figure out the rebuild the mesos06. Mesos11 and mesos06 are now have troubles, causing possible replication and peformance issues.
+
+Icaro - we have more than 200 fields, but for detecting duplicate specimen, we only need 10 fields. Thinking of creating columnar files with a subselection of the entire dataset. Wanted to reduce the data, but memory issues were reported. 
+
+Jorrit - maybe we can work through the examples for worksession including memory and caseSensitive option session. https://github.com/bio-guoda/preston-scripts for example . 
+
+Icaro - some columns seems to have been duplicate. 
+
+Jorrit - could you please open an issue https://github.com/bio-guoda/guoda-services/issues/new to detail the problems that you encounter? Please open issue any time you encounter these kinds of issues, including mesos06 / mesos11 failures. 
+
+Jose - would like to submit the NSF report in the next 30 days, before the end of 30 Aug 2019, sooner if possible. One possible way to make progress is to start filling out the paragraphs. I'd like to volunteer Michael to take the lead. 
+
+Michael - Google Doc for NSF report is available at https://docs.google.com/document/d/1IUHb-tZd5drh3RmiMgoicqzMimL6sxh9wyeGfgbJibw/edit?usp=sharing
+
+Michael - about the linkrot paper figures - https://github.com/bio-linker/linkrot-contentdrift-figures
+
+Jose - two things that need clarification - (1) if a URL cannot be resolved, do we assume that it has changed. For example, if it is a network issue, it cannot be resolved? What are the different kind of URL changes? Change in domain or change in last parts of the URL? (2) re: content drift - yellow part in graphs? 
+
+Michael - the yellow parts indicate that URL produced content that as different from previous content, or the first content ever produced by the url. 
+
+Michael - next steps are parsing out error messages vs. valid content, visualize content drift and link rot using URL status time series, global statistics like average life expectancy of a URL / shakiness metrics, investigate suspicious crawls (e.g., )
+
+Michael - Paper abstract:  
+
+Jose - each logic point of the abstract should have a corresponding section in the paper.
+
+Jorrit - Intro, Results, Methods, Discussions? (based on his abstract draft)
+
+Michael - I'll volunteer to merge the abstract and solicit comments by email . 
+
+Jorrit - about https://github.com/bio-guoda/preston-scripts . 
+
+Icaro - Mesos06 has been fixed by Nicolas - mesos11 is still down. 
+
+Michael - about parquet files - aggregates of all versions in time. Is there a way to only include data from a specific crawl? 
+
+Jorrit - Yes, just select only the dataset hashes that were included on that specific crawl using the ...#derivedFrom column in the parquet records. 
+
+Michael - if someone only want to have the most recent data, how do they cite that? How to cite a subset of all of Preston. 
+
+Parth - My name is "Parth"
+
+Icaro - I can imagine a scenario to assign bits (include / exclude) to select rows from datasets in a specific Preston dataset provenance graph , only producing a small datasets to annotate the rows that need to be included, rather than including >> GB full annotated dataset. 
+
+Jorrit - one idea is to introduce coordinates like: hash://sha256/a234 : filename : line number e.g. hash://sha256/a234:occurrence.txt:2023 / hash://sha256/a234:occurrence.txt:100/103 .
+
+
+
+## Previous Notes
+
+all agreed that next meeting will be 20 Aug 2019
+
+Jose - project report is due in 90 days. Action item for next meeting.
+
+Jose - about abstract - as reader, I'd like to know what link rot and content drift is. Link rot is the disappearance of ... (add definition link rot), same for content drift. Then say, these two problem affect occurs in the biodiversity datasets . . . 
+
+Jose - abstract should clearly express what the paper is about. 
+
+Jorrit - start with the context =biodiversity data network / state the problem - Researchers now use derived data from aggregators in their research without a way to properly cite and archive them. This means that the research cannot be reliably reproduced. - now link the problem to link rot / content drift by showing the URLs and DOIs are used to point to meta-data. We show that these URLs and DOIs are subject to link rot and content drift. We propose to re-introduce digital collection management via xyz to prevent link rot /ccontent drift and make research reproducible. 
+
+Jose - suggest to state as a general problem, then use biodiversity data network as a example - when using dynamic datasets it is often the case that you can no longer retrieve the exact copy of the data used. Currently, this problem arises in the current practice of using data from biodiversity data aggregators. 
+
+Michael - I noticed data drift not content drift. Is it the same? 
+
+Jorrit - see https://www.stm-assoc.org/2015_12_01_Digital_Publishing_Burnhill_hiberlink.pdf .  
+
+Jose - use prior work as an opening for the abstract
+
+Jorrit - suggest to do some more literature research on the topic, discuss more later in the meeting
+
+Preventing Link Rot and Content Drift in Biodiversity Aggregators
+Abstract: In this paper we evaluate the extent of link rot and content drift that results from current biodiversity aggregation practices, then demonstrate how to avoid[?] these issues by tracking changes in collection data and provenance [does Preston deserve a mention here?]. Link rot and content drift occur due to the use of unreliable referencing techniques, namely URLs, that neither uniquely identify data nor guarantee future accessibility. One alternative is to use content-derived identifiers that are both deterministic and unambiguous [see question #1]. This approach allows biodiversity data to be versioned and archived reliably so that no data is lost and experiments that use the data are reproducible.
+Add related work?
+Add specific results about frequency of link rot / content drift?
+
+Questions
+Is the objective of this paper to
+ expose temporal data issues o
+r to eliminate them?
+What is our exact solution for handling link rot / content drift? (more specific than "using Preston
+Lots of insight in reference #2
+What is our exact definition of content drift? Is there an already-established term that means the same thing?
+Data Drift
+Google Search gives lots of hits for this term (no hits for "content drift")
+Google Scholar gives zero hits for either "data drift" or "content drift"
+"Concept drift" seems to be an equivalent to "semantic content drift" and "semantic data drift"
+From reference #2:
+Binary content drift: the bits of a file change but the information does not, producing a different hash (e.g. order, spacing, format, compression changes, etc.)
+Semantic content drift: information changes
+How much of a front seat should Preston get? Is Preston itself the “solution” or just an example of implementing our methodology?
+
+Michael - ambiguous preston.acis.ufl.edu vs deeplinker.bio usage. 
+
+Jose - is the preston.acis.ufl.edu a mirror or main source. 
+
+Jose - setup a meeting with Ron to help sort out the details. 
+
+Ron - to send diagram / text diagram to help 
+
+Michael - has prepared some changes to address https://github.com/bio-guoda/preston/issues/11 
+
+Jorrit / Michael - discussed technical details + abstract approach
+
+Michael - word2vec ~ using tensorflow 
+
+## Previous Notes 
+
+Jose - would like to move deeplinker.bio domain as soon as we can 
+
+Michael - preston UFL server is getting the
+
+Jorrit -  discusses https://zenodo.org/record/3251134  / 
+Preston index file:  https://zenodo.org/record/3251134/files/2a5de79372318317a382ea9a2cef069780b852b01210ef59e06b640a3539cb5a
+contains:
+hash://sha256/89926f33157c0ef057b6de73f6c8be0060353887b47db251bfd28222f2fd801a
+
+Preston provenance log:
+https://zenodo.org/record/3251134/files/89926f33157c0ef057b6de73f6c8be0060353887b47db251bfd28222f2fd801a
+
+Provenance log contains all the datasets (urls + hashes) found in a particular biodiversity dataset network.
+
+Jorrit - claims to have turned zenodo into a distributed database, suggests to introduce this method to measure data dynamics 
+
+Jose - use phrase "distributed provenance-aware repository" instead of "distributed database".
+
+Jose - fair to say that we need this kind of scale to provide necessary building blocks for doing large scale linking of biodiversity data knowledge .  
+
+Jose - in investigating duplicate records, we used humans (= experts) to establish a provenance of records and reach our conclusion. Use provenance to help assist entity extraction. 
+
+Jose - starting writing the data access paper by -> abstract <- or method / writing helping to reach a common understanding / 
+
+Jose - have submitted a paper on "virtual specimen" , a digital entity that is linked to a specific collection adding more info, for Biodiversity Next , in Leiden 2019 . re: Alex Hardisty . Also see https://biss.pensoft.net/article/37033/ .
+
+Jorrit - some download speed tests curl https://zenodo.org/record/3251134/files/preston-00.tar.gz  
+
+on server in Germany: 
+
+```shell
+$ curl "https://zenodo.org/record/3251134/files/preston-01.tar.gz" > /dev/null  
+% Total    % Received % Xferd  Average Speed   Time    Time     Time  Current                                 Dload  Upload   Total   Spent    Left  Speed 100  161M  100  161M    0     0  62.0M      0  0:00:02  0:00:02 --:--:-- 62.0M 
+$ curl "https://zenodo.org/record/3251134/files/preston-02.tar.gz" > /dev/null  
+% Total    % Received % Xferd  Average Speed   Time    Time     Time  Current                                 Dload  Upload   Total   Spent    Left  Speed 100  174M  100  174M    0     0  59.6M      0  0:00:02  0:00:02 --:--:-- 59.5M 
+```
+
+on server at UFL
+
+```shell
+curl "https://zenodo.org/record/3251134/files/preston-01.tar.gz" > /dev/null                                                                          
+% Total    % Received % Xferd  Average Speed   Time    Time     Time  Current                                          Dload  Upload   Total   Spent    Left  Speed           100  161M  100  161M    0     0  1919k      0  0:01:26  0:01:26 --:--:-- 1713k
+
+```
+
+## Previous Notes
+
+Icaro - I'd like to have all the data in a single location / checking whether our current cluster are able to handle the volume on data / we'll continue to have challenges to access mobilize the data / useful to work with practical examples / 
+
+Michael - easier to understand the "preston" data structure / however, some work is needed to become more fluent in manipulating the data using the "preston" data structure / 
+
+Icaro - important to remember where things are / some more practice is needed to become a little more fluent in accessing the data / sometimes hard to find examples of how to access or manipulate the data
+
+Icaro - Graphs creation: https://github.com/bio-linker/change_tracker/blob/master/preston-amazon_graphs.ipynb / introduces a data graph (related terms like Spain, Denmark) and record graph (relating records to data graphs and each other) / likely signature terms are intuitively those that are included on the original label (e.g., scientific name, location, date)  
+c61c2622391ae5b8fabe7003c3228934
+4256fd83db9270d2236776bc4bd45e22
+
+We've determined that the two datasets
+2064  preston cat hash://sha256/4256fd83db9270d2236776bc4bd45e22b15235e0798ba59952f8ddd1f7fbe7b2 > newer.zip 2065  preston cat hash://sha256/c61c2622391ae5b8fabe7003c32289342a874d306724f7111e49b2a90d8be56c > older.zip 
+
+contain the same occurrence records, but their archive hashes are different because of the ordering and some meta data changes. 
+
+So, yes, there are duplicate records and now the question is: how we record / store the relationship between those duplicate record for downstream analysis?
+
+Icaro - one way to capture the relationship is to calculate some unique id of the records, then create a list duplicate records.  
+
+Michael - share an idea to related to word2vec. take a universe of unique words and predict which word we are looking at given the context using a neural network. Discussing https://skymind.ai/wiki/word2vec
+
+Icaro - how are we going to feed the neural network (scale: dataset / all datasets / record ? ) . 
+
+Michael - idea: learn what individual value of a field means, using this, we can use the numerical representation of the value:field, to compare value-field pairs across records numerically. 
+
+Icaro - utilization of word2vec to completing or interrogating data - e.g., what are the similar/closest collectors?  what are the closest things related to a country? Link the biocollections to actual other types of resources like text corpora. We are able to link across disciplines, we can open a window of knowledge. 
+
+Michael - build a basic graph of a toy dataset / build a node for each distinct terms and associate it to a record / similar to Icaro
+
+Icaro - how to implement word2vec with preston-amazon dataset. 
+
+Jorrit - one idea to capture / record a graph is to re-use the preston triple nquad thing:
+
+<subj> <verb> <obj> . 
+
+<node id> <assiociatedWith> <term> .
+
+<hash://sha256/ae521...> <associatedWith> "Greece" .
+<hash://sha256/bef21...> <associatedWith> "Greece" .
+<hash://sha256/bef21...> <associatedWith> "Homo sapiens" .
+
+Preston Archive -> "magic" ->       <hash://sha256/ae521...> <associatedWith> "Greece" .
+<hash://sha256/bef21...> <associatedWith> "Greece" .<hash://sha256/bef21...> <associatedWith> "Homo sapiens" .
+
+Preston Archive -> "magic" ->       <node id 1> <dwc:locale> "Greece" .
+<node id 2> <dwc:locale> "Greece" .
+<node id 3> <dwc:scientificName> "Homo sapiens" .
+
+Michael - first step: convert Preston to Parquet . 
+
+Icaro - why not use the https://github.com/bio-guoda/preston-amazon to start, it has .parquet files. 
+
+Jorrit - https://github.com/bio-guoda/preston-scripts https://github.com/bio-guoda/idigbio-spark
+
+## Previous Notes 
+
+Michael - contacted collections manager related to the duplicate specimen, here are the replies:
+ 
+From: Kirstin Phillips <xxxx@musnaz.org> 
+Sent: Tuesday, June 4, 2019 12:39 PM
+To: Elliott,Michael J <xxxx@ufl.edu>; xxxx@asu.edu
+Cc: xxxx@nau.edu; xxxx@nau.edu
+Subject: RE: Duplicate Records
+ 
+Hi Michael,
+The records that are in the General Observations generally do not have physical specimens associated with them, but the data is entered there to make transferring the data between institutions easier. In this instance, Rink made two collections of the same occurrence and distributed them to the two different institutions (ASC and MNA) (#1 below) and recorded the data first in General Observations. This is clear to me, so I don’t know that extra metadata is needed, but I use the database all the time. 
+ 
+The issue that we have is if one specimen is annotated, there isn’t a built-in automated way to let the other institution know that the collection has been annotated. 
+ 
+- Kirstin
+ 
+--
+Kirstin Olmon Phillips
+Botany Collections Manager
+Museum of Northern Arizona
+3101 N. Fort Valley Road
+Flagstaff, AZ 86001
+928-774-5211 ext. 216
+xxxx@musnaz.org
+ 
+ 
+ 
+From: Elliott,Michael J <xxxx@ufl.edu> 
+Sent: Monday, June 03, 2019 3:48 PM
+To: xxxx@asu.edu
+Cc: xxxx@nau.edu; xxxx@nau.edu; Kirstin Phillips <xxxx@musnaz.org>
+Subject: Duplicate Records
+ 
+Hello,
+ 
+My name is Michael, I'm with the ACIS lab at the University of Florida. Our current work includes identifying duplicate specimen occurrence records.
+ 
+SEINet lists three records (linked below) as "duplicates" of each other. I'm wondering what the definition of duplicate is here:
+1) Different physical specimens of the same occurrence that were distributed to different institutions
+2) Different digital records for the same physical specimen
+ 
+http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7862724
+http://swbiodiversity.org/seinet/collections/individual/index.php?occid=13184287
+http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7254368
+ 
+In the case of duplicate records referring to different physical specimens (case 1), would there be specific metadata that would make it clear?
+ 
+Thank you,
+ 
+Michael Elliott
+Graduate Research Assistant
+ACIS Lab, University of Florida
+
+-------
+
+Another reply
+ 
+From: Edward Gilbert <xxxx@asu.edu> 
+Sent: Tuesday, June 4, 2019 1:05 PM
+To: Kirstin Phillips <xxxx@musnaz.org>; Elliott,Michael J <xxxx@ufl.edu>
+Cc: xxxx@nau.edu; xxxx@nau.edu
+Subject: RE: Duplicate Records
+ 
+Hi Michael,
+ 
+Of the 3 occurrences, the two below reference separate specimens from the same collection event. These are “specimen duplicates”. Even though they reference the same collection/occurrence, they will differ in assigned catalog numbers, occurrenceID GUIDs, recordID, and annotation histories. 
+ 
+http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7862724
+http://swbiodiversity.org/seinet/collections/individual/index.php?occid=13184287
+ 
+The third occurrence is not referencing a specimen, but rather the original observation made by the collector, which resulted in the two specimens. This observation is maintained as a place holder for the collector, and differs in occurrenceID GUID and recordID. It also offers an opportunity to link the original field image, which gets linked to the specimens via the duplicate cluster linkages. 
+ 
+http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7254368
+ 
+-Ed Gilbert (SEINet admin)
+ 
+ 
+From: Elliott,Michael J <xxxxx@ufl.edu> 
+Sent: Monday, June 03, 2019 3:48 PM
+To: seinetadmin@asu.edu
+Cc: xxxx@nau.edu; xxxx@nau.edu; Kirstin Phillips <xxxx@musnaz.org>
+Subject: Duplicate Records
+ 
+Hello,
+ 
+My name is Michael, I'm with the ACIS lab at the University of Florida. Our current work includes identifying duplicate specimen occurrence records.
+ 
+SEINet lists three records (linked below) as "duplicates" of each other. I'm wondering what the definition of duplicate is here:
+1) Different physical specimens of the same occurrence that were distributed to different institutions
+2) Different digital records for the same physical specimen
+ 
+http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7862724
+http://swbiodiversity.org/seinet/collections/individual/index.php?occid=13184287
+http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7254368
+ 
+In the case of duplicate records referring to different physical specimens (case 1), would there be specific metadata that would make it clear?
+ 
+Thank you,
+ 
+Michael Elliott
+Graduate Research Assistant
+ACIS Lab, University of Florida
+
+----
+
+Icaro - suggests to figure out how common the patterns of duplication is. 
+
+Icaro - shares his work published at https://github.com/bio-linker/change_tracker/blob/master/sc_name_graph.ipynb . Using a graph visualization for a large dataset is a challenge. Graph visualization becomes more pragmatic when relevant sub-selections of a graph are made. 
+
+Jorrit - existing network analysis tools ~ cytoscape, gephi Also see https://github.com/jhpoelen/eol-globi-data/wiki/Network-Analysis-and-Visualization-Software . 
+
+Jose - interested in combination of machine and human intelligence. The topic of duplicates quickly reveals that is it really hard to tell records apart. To validate things that are done mechanistically. We need a way to get humans to traverse the mechanistically linked graphs between records (identical / duplicates). If we have a way to quickly validate the graph and capture the outcomes. For freshdata use-case, a useful addition would be to visually represent what has changed. This might allow the person to sift through relevant changes quickly.
+
+Icaro - here we are comparing indivual records ~ at the end we can create similarily of one record to the other ~ a list of candidate duplicates. Using a combination of several fields, we can (potentially) make a pragmatic metric for similarity/duplicates, not just based on a single field.
+
+Icaro - HDFS outage ~ name nodes mesos01 and mesos02 were full ~ out of disk capacity. I restarted all the nodes. After waiting for a while, things stabilized. Problem - not quite sure how to prevent this from happening. Ideas - cleanup temporary space? Not clear what files caused the disk space outage. 
+
+## Previous Notes
+
+Michael - shares some questions about the Zhang et al. 2018 
+Jose - about Zhang et al. 2018 - wonder how the datasets used in the study related to the datasets that we used. Assumption is that computational complexity is too high. In many situations, we may not have to deal with the datasets in their entirety. In the case of iDigBio - initially we may have some duplicates, once you have the number of records. Say we have a dataset with a million records, run an algorithm to find 100 duplicates, then we end up with (million - 100) records. After calculating the initial deduplicated dataset, determining whether new records are duplicates can be calculated more efficiently. 
+Jorrit - the first step to detect duplicates of millions of records is likely to experimentation and re-processing. Two use cases can be distinguished - (a) the creation of a full/big de-duplicated corpus (b) check for duplicated of a relatively small set of records against de-duplicated corpus . 
+Jose - if we have some graph-based representation of the datasets. [...]
+Jose - regarding the HDFS / infrastructure - analyze the problem first, do some investigation.
+Icaro - Previous times I restarted services / machine to fix the nodes. What is the cost of having the infrastructure in the cloud? Suggests to set alarms, better management tools. Cloudera cluster might provide tools. 
+Michael - thinking of using location only subrecords to link records by location / thinking in terms of many layered graphs (e.g., location-based graphs, taxonomic name-based graphs). Consider the scalability of existing libraries when selecting data workflow components. 
+
+Icaro - visualize the dataset graph network to help better understand it -  
+
+Jorrit - shows a prototype on how to stream biodiversity datasets graph into node javascripts
+
+#! /usr/bin/env node const request = require('request'); 
+const N3 = require('n3');  
+const parser = new N3.Parser();  
+const rdfStream = request('https://deeplinker.bio/af8f9ed321d9c403617f54a96e3217adc918970fbbfe8b8715359669f4890b63');  parser.parse(rdfStream, console.log); 
+
+Jorrit - https://d3js.org is used often to visualize graphs. 
+
+Michael - found that SEINet (dataset) marked the two data records as duplicates. Relates to  https://www.idigbio.org/portal/records/a41c5580-1208-48da-8c78-f20df02993d7 https://www.idigbio.org/portal/records/56938e5c-8cc7-4bf7-887e-511c09b2c50f   . See e.g., http://swbiodiversity.org/seinet/collections/individual/index.php?occid=7862724 .
+
+Jose - Is is a duplicate record or a duplicate specimen? Let us sit down with someone from iDigBio. 
+
+Jorrit - made some improvements in processing dwca in the preston graph , see https://github.com/bio-guoda/idigbio-spark/blob/cf01c0e1e0634d8108a89987d9a9a519cd1bd1ba/src/main/scala/bio/guoda/preston/spark/PrestonUtil.scala#L266 . 
+
+## Past notes 
+
+Icaro - iDigBio engineering (Nicolas et al.) confirmed that iDigBio data in guoda HDFS is not part of a backup strategy. 
+
+Icaro - I find the Peter Christen workshop records useful - Peter Christen: Session 1 - Record Linkage Workshop at the ADRC-Scotland, 13 July 2015 https://www.youtube.com/watch?v=DyGonV7A_EY 
+
+Icaro - check reason of the HDFS outage 
+
+Jorrit - sync-ed preston.guoda.bio GBIF/iDigBio/BioCASE observatory with guoda HDFS . Took about 5-6 days. Use script at https://gist.github.com/jhpoelen/f0213d6bbbf3af3d8484e2ef6d6a8b81 with a new feature of preston to stream content straight into hdfs via https get requests. 
+
+Icaro - about data up-to-date-ness ~ 3 months old data is ok. 
+
+Icaro - ideas about duplicate detection in https://github.com/bio-linker/change_tracker/blob/1a334d1f55baaf1361cfa268f16ab2ea52f99ea4/GraphCreation.txt . 
+
+## Previous Notes
+
+Jose - on 16 May 2019 Michael will present on Zhang et al. Probabilistic Signatures 1p/3p
+
+Jorrit - would like to join, please share 
+
+Jose - expecting NSF to request a report - need to think about what we'd like to share. ETA ~ June / July. Icaro to share the questions. 
+
+Jose - from local meeting yesterday - review open items - and status update icaro / michael 
+
+Icaro - Nicolas about backup - they need to review the backup strategy. There's two new members in the iDigBio team and they are revisiting the backup strategy. 
+
+Jose - suspects that HDFS is not used for the iDigBio backup strategy. 
+
+Michael - https://www.idigbio.org/portal/records/a41c5580-1208-48da-8c78-f20df02993d7 https://www.idigbio.org/portal/records/56938e5c-8cc7-4bf7-887e-511c09b2c50f  Question - is this a duplicate record or an example of two specimen that physically exists in two separate collections? Found the duplicates by using the idigbio search pages using specific species name and same collection date. 
+
+Jose - find a way to detect duplicate candidates + a way to confirm 
+
+Icaro - Spark GraphX - mount the amazon-preston dataset - how are we going to use the graph? What are the vertices? Do we lose the notion of a record when we move into a graph? E.g., specific scientific name is a node in a graph, when a name is repeated, how do we know that the scientific name is shared across records. How are we going to detect the duplicates? At the moment of creating the graph? Do you have to regenerate the graph on a new duplicate detection method? How to prune or avoid cross-reference all the records?  We could use a limited number of connections, e.g., 10 most similar values, to reduce complexities. We need to keep different graphs: a similarity (inferred connection) graphs, a graph of records with known connections? Basic question - do we need a graph to link records, or can we use a more traditional relational scheme? 
+
+Jorrit - talks a bit about an implementation of Zhang et al. 2018 see https://github.com/bio-guoda/idigbio-spark/blob/4fee3f40e8a914c1469c4aa5f6905976cf8b9f4e/src/test/scala/bio/guoda/preston/spark/ProbabilisticSignatures.scala  .
+
+
+## Previous Notes
+
+Anne - chair of RDA research data alliance working group / we have to come up with recommendations re: attribution meta-data standard / ORCID would be a participant in "blood hound" pilot to try out getting specimen to show up in ORCID profiles / we need identifiers for people and specimens / working with VIVO to add identifiers for activities / working with DwC structures / big problem: *specimen* identifiers / I hope to re-use a method that does not rely on unique specimen identifiers necessarily / 
+
+Jose - how do specimen records identifiers come in? 
+
+Anne - pilot focuses on specimen identifiers, but also relates to activities related to specimen . 
+
+Icaro - main topic is: how to integrate humans and machines to extract information in biological collections. Generate methods that intelligent so that they can ask humans/experts only when needed. EAGER project has relationship with this ~ data science applied to 
+
+Michael - find relationships across records in iDigBio / GBIF to build a graph. Duplicate records specimen. Getting out of this meeting: clearly defined use cases. 
+
+Jorrit - suggests to defined use case and figure out . 
+
+Anne - I wrote down the use case @ https://github.com/bio-linker/organization/wiki/Including-specimen-collection-based-metrics-on-a-professional-profile - might be related to deduplication of records use case -https://docs.google.com/document/d/11ikZN5hGFqqaCdElaqP-K-_xHaLn6SftBHzaWUTKIH4/edit# . Shared activities on a given entity. 
+
+Jose - is there any notion of versioning regarding the entity? From a curation perspective: is the curator of the specimen has an opportunity to change some properties of the specimen, what happens?
+
+Anne - would need more input from collections / curation communities . Transforming an object : transform specimen 1 into specimen 2 as modeled by Prov . Or use an activity to defined an action performed on a specimen. 
+
+Jose - how to capture the case where things are related and/or change without having explicit documentation of activities or transformations of specimen and their records?  
+
+Anne - most data sources have their own identifiers / but they might get messy when aggregators try to incorporate different identification schemes from different sources.
+
+Jose - you mentioned some early adopters? Who are they?
+
+Anne - Providers: "bloodhound" (https://bloodhound-tracker.net) /  Peter Cornwell Data Futures (annotation lists/ collections) / ORCID . Trying to get the pilot worked out before TDWG 2019 . 
+
+Jose - what is the uptake of ORCID in the biocollection community? 
+
+Anne - not sure. . .
+
+Jose - use case included the creation of a specification. Do you imagine each researcher have a repository of curated entities, agents and their activities? 
+
+Anne - whatever software systems that folks are using will keep this information. Many already do, but are not exporting it yet. We are talking to Specify, Arctos, Taxonworks, Symbiota to export this data . Datasets not managed by these software systems, you can keep records in tabular form. 
+
+Jose - the responsibility in keeping track of the activities related to specimen responsibility lies with the curator of the entity. Somehow, aggregators would be able to extract this. A possible question that would be asked is: how can I link my original specimen to derived record that are no longer linked to the original? 
+
+Anne - Collectors and institutions would like to know how their specimens are being used. 
+
+Jose - what is attribution meta-data? 
+
+Anne - Attribution metrics vs usage metrics. Our use case concerns attribution metrics. Other group in RDA is working on provenance.
+
+Jose -  main data integration use case: Resolve entities where identifiers are not readily available. 
+
+Icaro - different institutions assign different identifiers to the same specimen. 
+
+Anne - most folks are throwing up their hands on that problem - another example of the social problem related to unique identifiers. 
+
+Jose - to make the problem actionably - it would be useful to have actual data to work with. How can we access "realistic" data? How can we generate a dataset that mimicks the absense of identifers in actual data. The idigbio and gbif networks work with providers to ensure that minimun identifiers requirements are met. A common problem - different identifiers are assigned to a specific specimen. 
+
+Anne - we'll keep you informed about how the pilot goes. We won't need the entity resolution w/o unique identification.
+
+Jose - feel free to ask questions whenever you'd like. Happy to keep you posted.
+
+<Anne, Jose leave>
+
+Icaro - many records have to few identifying information to reliably detect duplicates. We may need to go back to institutions with these records. 
+
+Jorrit - relates to definition of signatures in Zhang et al. 2018 Scalable Entity Resolution Using Probabilistic Signatures on Parallel Databases . 
+
+Michael - important to calculate the specificity as well as the similarly.
+
+Jorrit - related to recall (able to find what you are looking for) and precision (how good it your detection / linkage/ similarity) . 
+
+Icaro - re: recall / precision - visually label records
+
+Michael - building a ground truth system - how to build a test set?
+
+Icaro - most of the darwin core term are not verbatim, how to get the verbatim data? 
+
+Jorrit - Preston does not used processed data, but goes straight to the original data.
+
+gbif/idigbio do roughly three things:
+1. keeps a registry of RSS feeds or datasets to that point to the host institutions data endpoints (e.g., phonebook)
+2. keeps a giant aggregate "enhanced" or "annotated" dataset of all data for ease of discovery
+3. maintains a portal with all sorts of fancy web ui / searches
+
+Preston only use 1. when crawling. GBIF / iDigBio networks to regularly check-update data endpoint.
+
+Icaro - many records do not have a link (e.g., a url you can click on in a web browser). Some specimen do not have an image. Proposes to implement a process to capture all the different cases of entity resolution: the ones that we know how to handle automatically, and the ones that humans are needed to clarify.
+
+Michael - next step - get duplicate data to evaluate similarly metrics / I'll be busy until meeting start of May. 
+https://github.com/bio-linker/change_tracker/blob/master/similarity_analysis.ipynb
+
+Icaro - shares results on levenshtein and jaccard similarity . I'd like to think about how to generate a graph based on the similarly measures. I'd like to have a way to be able to graph navigate visually or programatically. With this you can better enable humans to make connections / suggestions. Next step - experiment with visualization of similarly. 
+
+Jorrit - spark has some levenshtein implementation -  http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.sql.functions$@levenshtein(l:org.apache.spark.sql.Column,r:org.apache.spark.sql.Column):org.apache.spark.sql.Column
+
+Icaro - shared that he was able to use WordNet with a custom vocabulary (incl. abbreviations / synonyms) to allow for query expansion by including synonyms of search terms. 
+
+## Previous Notes
+
+- Icaro backup strategy is still ongoing.  
+- Michael about distance metrics - notes not yet available online . Used the SequenceMatcher algorithm (https://docs.python.org/2/library/difflib.html) from the difflib library to compare fields between two records. To compare two different records, we need an algorithm for aggregating the calculated similaries of each pair of fields in the records. For now I'm using a simple average. Need to find actual duplicate records to evaluate the algorithm's effectiveness. The SequenceMatcher deals with typos and reordered words well.
+- Icaro - about distance metrics and discusses his notes at https://github.com/bio-linker/change_tracker/blob/master/sim_metrics.ipynb . mentions also probabilistic databases https://en.wikipedia.org/wiki/Probabilistic_database . We need to have a place to put these kinds of record relations once we compute them, see comments in the jupyter notebook for details. Need different comparison methods depending on field type. The notebook includes examples of scientific name that are highly similar. Claims that the technical side is not a problem - I need to figure out how to find a useful representation to satisfy one or more of our use cases.
+- Jose - if you have a similary graph, the complexity of inserting a node should be relatively low. Overall question - how to update the similary graph when new data comes in? Thought: lets postulate that there will always be dirty data, always be duplicates and some researcher would be interested asking from a dataset: give me all the records that are exactly like "this" or have certain degree of similarity. Records that are relevant in some way. Then, the system would be able to say: here are the records with the exactly the same and also there are the records that a similar. Tool to directly support querying dirty data.
+- Jose suggests to review the Zhang et al. 2018. Scalable Entity Resolution Using Probabilistic Signatures on Parallel Databases. https://arxiv.org/pdf/1712.09691.pdf and http://users.cecs.anu.edu.au/~Peter.Christen/ - 2012. [book]. Data Matching - Concepts and Techniques for Record Linkage, Entity Resolution, and Duplicate Detection . https://www.springer.com/us/book/9783642311635 . 
+
+
+
+Icaro - in discussion with Nicolas / Jose regarding expanding of the HDFS cluster. Nicolas is going to double check the specs. After that (hopefully) Jose will sign off on the purchase order. Node 11 still has malfunctioning harddisk, needs replacing. 
+
+Michael - setup a spark/ scala / jupyter notebook in amazon cloud
+
+Icaro - creation of network map has been discussed with Nicolas and "new" admin Ron Canepa . 
+
+Jose - how would we contribute to Fresh Data?
+
+Jorrit - processing algorithm Fresh Data reside in https://github.com/bio-guoda/idigbio-spark / guoda computer cluster is used to do the actual execution of the algorithm. 
+
+Jose - Prefer no to be get too much into the details of operating Fresh Data. Focus on methods and algorithms rather than maintaining the Fresh Data prototype. Perhaps we can focus on a specific instance of FreshData's use, .e.g., one instanceof "detect notifications of new occurrence records for specific trait (e.g., body size), taxonomic name strings, geospatial domain, by data source /collection to update checklists, notify publishers of data use." Is it possible to characterize such a case, i.e. what datasets to use, how they are stored/accessed, how they could (alternatively) be used/stored/accessed for more efficient change detection and notification, what is/are to be detected,  etc. ?
+
+Icaro - I've been able to read parquet files, but haven't yet tried a big collection of parquet files in the hdfs cluster
+
+Michael - the content that Icaro added to the preston intro makes the existing diagram easier to understand.
+
+Icaro - I know how to calculate sha256 hashes in spark / dataframes / parquet - but need to come up with the algorithm / method in which the calculation is used to some meaningful performance analysis.
+
+Icaro - has access to all the servers
+
+Jose - I'll ask Matt or contact administrative assistent  about deeplinker.bio guoda.bio .
+
+Jose - what is the spec for the preston data observatory. Suggest to create a new server rather than dig up the old one. 
+
+Jorrit - currently, it runs on a 16GB mem / quad core /  1.5 TB raid disk + unlimited bandwidth. It runs ubuntu 18.04 LTS  oracle java sdk 8, with a vanilla nginx web server to service the deeplinker.bio content from disk.  Periodically runs preston to . An image exists for the preston crawling part, see github.com/bio-guoda/preston/releases .
+
+Michael - shares https://github.com/bio-linker/organization/wiki/Duplicate-Detection-Definitions . 
+
+Icaro - we are trying to detect duplicate records. These duplicate records might point to duplicate specimen. 
+
+Jose - suggest to expand duplicate tracker points with specific real-life examples. E.g., (1) two literally identical records, (2) two records that are duplicates but are not literally identical (like different versions of a single record), (3) duplicate records that contains overlapping information where one might contain a subset of the other.
+
+Jose - discussed using distance metrics (e.g., records with same scientific name, records with another field) - similarity could be distance between a graph or path between in a graph. This similarity metric would be a gradual metric [0..1] rather than {0,1} (same of not same). 
+
+Jose - is it worth detecting literal duplicates? Examples - compare individual field between two records instead of concatenating values of fields as an unstructured strings. In the process of detecting duplicates might be efficient with specific fields rather than all the fields. 
+
+Icaro - share his analysis via https://github.com/bio-linker/change_tracker/blob/master/terms_uniqueness.ipynb - improve way to calculate / show duplicate records / showing which fields are different / experiment with levenstein distance with similarity ~ (1 - normalized levenstein distance) ~ 
+
+Michael - interested in looking at machine algorithms to detect which fields are useful for detecting . For instance, take 200 different fields, turn values into numbers, feed into neural network, and train neural network to determine which specimen the record references
+
+Icaro - sometimes it is difficult to decided whether records are duplicates. Can we involve humans to help decide whether the records are duplicates?
+
+Michael - with a confidence estimate you can measure whether a processing step / method will increase or decrease quality of detecting duplicates. 
+
+Jorrit - will invest time into reading up on methods to detect duplicates. 
+
+Icaro - take Jose's examples 1-3 and show real-life data examples. 
+
+
+## Previous Notes
+
+Jose - catch up / share comments
+
+Icaro - looked at jupyter notebook / some sha256 hashes coding / detect repetition by duplicate sha256 hashes / see https://github.com/bio-linker/change_tracker/blob/77bab673a42e0f9d72b3aa85d6980201f8993fc8/sha256_fields.ipynb / questions - if two records have the same values, are they the same specimen? how to identify identical records without relying on specific identifiers ? These questions connect to our "Fresh Data" use case. 
+
+Jose - helps one track changes on the same record. Consider curiosity questions like: Can we have two records that have different triplets/occurrenceIDs, but are exactly are derived from the same specimen? Or another questions: what is the degree of similarily across all the records? For instance, is there a way to add a second term to a triplet (e.g., name of collector, scientific name) to make the uniqueness of the triplet more robust. What is the definition of identical records? 
+
+Jose - re: degree of similarity - consider an list of hashes for each record that are generated from permutation of field values (e.g., hash using only single field value + hash using two field values . . .) . To establish a more continuous of degree of similarity (e.g., yes/no vs. 0.8 similar) 
+
+Michael - from Nicky Nickolsen et al. we know that contributor names  / scientific names are formatted differently. So, more processing is needed (e.g., entity resolution) is needed. A question - When do we look for the duplicates? 
+
+Jorrit - mentioned MinHash as an alternative to calculate a more continuous degree of similarly.  
+
+Icaro - we need to test our approaches on big scales as we consider similarly algorithm. 
+
+Jorrit - can we define our (sub) goal as finding a suitable similarity algorithm.
+
+Icaro - we need a way to identify one record from the other. 
+
+Jose - suggests to go through the basics of identifiers - unique, immutable and not re-used. Find ways to detect combination of fields that satisfies the properties of identifiers. First compare similar things, then, proceed to find records that talk about similar topics (e.g, record A and record B both discuss Homo sapiens). 
+
+Jorrit - duplicate records are highly similar records. 
+
+Icaro - what are the fundamental terms rather than using "record". Creating identifier to calculate duplicates to see whether records overlap. 
+
+Michael - should we even consider duplicate resolution or identifier generation.
+
+Icaro - next steps - experiment with calculating the uniqueness of indivuals fields as well as uniqueness of combinations of individual fields (first with small dataset, then increase dataset size). Systematic way to detect individual fields, or combination of them fields, that have properties of identifiers. 
+
+Michael - different kinds of records might have different kinds of useful combinations of fields that have properties of identifiers. For instance, dataset A might not have fields that data B uses to for identification purposes. Developed identification methods are/ maybe context specific. 
+
+Icaro - if instutitions follow darwin core specifications, then they have to format values in specific ways (e.g., contributor string specification). iDigBio runs a process to normalize terms to "standardize" field values. 
+
+Jorrit - Should we integrate these field value normalization algorithms into our analysis?
+
+Jorrit - Open question: should we consider aggregated / annotated datasets (e.g., pre-processed iDigBio/GBIF datasets) as well as source data sets?
+
+Michael - am going to look at Fresh Data use case / write up section on definitions 
+
+Icaro - continuing to work on the hardware specs / purchasing and work with vendor to check compatibility. 
+
+Gil et. al 2018. Use of globally unique identifiers (GUIDs) to link herbarium specimen records to physical specimens. https://doi.org/10.1002/aps3.1027
+
+Icaro - about HDFS sizing - https://github.com/bio-linker/change_tracker . https://github.com/bio-linker/change_tracker/commit/56910dd19ae8541d47149ba04b8bde5fcac4f69e#diff-65fe84d6d428a13025b726e1c7372f1d document that includes information about the setup . Conservative sizing estimates (double data) for next two years, ~17 TB of storage needed. Suggesting to look at cloudera or other distributions to make administration easier and more visual. 
+
+Jorrit - suggested consider mesosphere as well as cloudera.  
+
+Icaro - are still working on making it easier to maintain the cluster without having to wait for Nicolas. Prefer to do things independently. 
+
+Michael - regarding duplicate detection - two phases to detect duplicates: first, compare all the records with a little data as possible, fast, but might include false positives. Second phase would be slower, but more accurate: only true positives. Having a distance metric associated to records hashes, so that you can sort by distance metric to discover similar records (nearest neighbor instead of cross-join). Raw data vs feature extraction based distance metric. Helps have homogenous data formats. Experimentation with data is needed to select distance metric. Currently busy with setting up a spark system and getting access to data. 
+
+Icaro - collections are usually divided into separate fields (e.g., entomology, zoology), perhaps we can use that our advantage.
+
+Michael - good idea to generalizability - best to have an algorithm detect fields that indicate . Perhaps think of ways to implement human-machine interaction so that a machine-learning algorithm can aks for human intuition to guide training and classification specifically for duplicate detection.
+
+Jorrit - did a walkthrough of using spark in combination with preston - 
+
+here's a history of the spark-shell commands - 
+
+```
+val someData = spark.read.parquet("data-processed/22/0f/220f6dd60ceba458c9b942e205675773d336ab3b0227e3fc04e7c854c85811ad/core.parquet")  someData.printSchema 
+someData.select("`http://rs.tdwg.org/dwc/terms/kingdom`")  someData.select("`http://rs.tdwg.org/dwc/terms/kingdom`").distinct 
+val uniqueKingdoms = someData.select("`http://rs.tdwg.org/dwc/terms/kingdom`").distinct
+uniqueKingdoms.show(10)
+val allData = spark.read.parquet("data-processed/*/*/*/core.parquet") 
+allData.count 
+val allData = spark.read.option("mergeSchema", "true").parquet("data-processed/*/*/*/core.parquet")
+val mergedData = spark.read.option("mergeSchema", "true").parquet("data-processed/*/*/*/core.parquet") 
+val allData = spark.read.parquet("data-processed/*/*/*/core.parquet")  mergedData.select("`http://rs.tdwg.org/dwc/terms/kingdom`") mergedData.select("`http://rs.tdwg.org/dwc/terms/kingdom`").distinct.show(10)  mergedData.write.parquet("core2.parquet") 
+:quit  
+:history
+```
+
+
+
+## Previous Notes 
+Icaro - Nicolas located nodes 7-11 . Harddisk needs replacing. Need to reconsider configuration of the worker nodes and HDFS / distributed storage. 
+
+Jorrit - suggest to turn off misbehaving node 9. 
+
+Icaro - we should begin to the process in creating spec for storage and compute. Use the growth curve based on previous analysis for the next two years. Storage should be at least 40% free. 
+
+Jorrit - the preston archive at https://preston.guoda.bio . 
+
+Jorrit - added some more data to https://github.com/bio-guoda/preston-amazon . 
+
+Jorrit - how to best format our data for analysis? example of how to select many files in spark https://github.com/bio-guoda/idigbio-spark/blob/a79e7377899a682d1cd5db5501572476b4bc1e5a/src/test/scala/bio/guoda/preston/spark/PrestonUtil.scala#L100 
+
+Jorrit - to load many files in spark, you can do stuff like:
+
+val df = spark.read.parquet.load("data/*/ab/*")
+
+occurrence.txt
+occurrence.tsv
+occurrence.tab (names + locations + time etc)
+taxa.tsv (names only)
+meta.xml references the other files
+
+Jorrit - how to make the preston data more easy to access? 
+
+Icaro - in order to get started, we need a single file with data in it. Later, we can use fancy spark features  / code to do schema merging on all the files. We need to have a single, unified view on all the data. 
+
+Michael - suggest to order the columns by alphabetical order when multiple columns are used. Two levels of search to detect uniqueness of records - a cheap and more expensive. Cheap: prioritize the ones that we expect to be more unique (e.g., record number, collector id). Promising columns can be selected using some statistic. 
+
+Michael, PhD student for Jose - is interested in applying biodiversity data. Being able to make a program/system to detect relationships between datasets. 
+Icaro - PhD student for Jose - HuManE project put together human and machine to extract information. Combining machine learning + crowd sourcing. 
+Jen - beneficiary of GUODA, use case: connect people with new occurrence data of interest. For instance, notify me of new records related to grasshopper species appearing in Idaho. Another use case: monitor invader detectors, urban early detection, ports of entry, interested in coordinating monitoring newly introduced species. Prototype involved Washington DC area monitoring. Users in general - they all have their own needs, and have data sources in mind. They bring (smallish) data of interest from known entities, e.g., state offices, local non-profits, academic labs . 
+Jose - in trying to detect new occurrences, what was the approach used? e.g., new data that was added to existing datasets, or look at changes in the existing versions of the datasets. 
+Jen - datasets were added and update on irregular schedules and delta's were calculated. The notification would be triggered that includes any newly detected records that matched their queries. 
+Jen - best parts were discovering of new use cases and new datasets when interesting with users. for instance, SciStarter wanted to show data needs to their citiizen science communities by publishing the *queries of interest* as well as the data. Use research queries to connect researchers with citizen scientists. Not only notification of new records, but also notification on queries including records from a specific data source --> data use notification. Citizen science community was quite to show data use to justify their project. Not just limited to citizen scientists. 
+Jen - two general areas that were challenging - you have to have enough people looking for data/users to engage in story telling, user interactions: medium to long term goal to allow for this to happen. Another part: technology is hard enough to keep running over a long period of time. 
+Jen - based on similar experiences - I'd start on a smaller scale, smaller datasets. The most successful use cases would not have needed GBIF / iDigBio, reducing the dataset from ~1B to 10M. 
+Jose - interested in matters related to identifiers. Where there issues with re: identifiers ?
+Jen - internal problem involved detecting unique records. 
+Jorrit - DwCA - occurrenceId were used as a way to internally detect new records.
+Jen - Taxonomic names - any project that aggregates occurrence records has the issue with taxonomic names. Some providers re-use taxonomic identifiers or have other ways to reconsiliate taxonomic names and ids. Taxa are more fluid that occurrence records. No clear taxonomic identification solution/scheme exists. 
+Jose - we are interested in relating, of find relationships between, records even though no clear, or no, identifiers exist. Intuitively, relating records without identifiers make sense, and we are finding use cases will help us make this computable and concrete. Show relevance as well as provide insights on replacing/using/dealing with identifiers.
+Jen - did you look at Nicky Nickelson's work on following the 'human' contributors to records. Another use case: place names (aka place names, locality)
+Jorrit - project GeoLocate deals with locality -> coordinate problem. 
+Jen - "cyborg" workflow with having machines asking humans for help make sense
+Jose - having a record
+
+Icaro - checked the fresh data site - little confusing - 
+
+Icaro - cannot run queries on the cluster, contacted Nicolas about it. 
+
+Icaro - checked the sha256 hash libraries - easy to use the library. I want to try with the "real" data. Need access to representative dataset . Checked Nicky's paper : what is the criteria they used to detect duplicates: collector, eventDate, recordNumber that the collector assigned. They selected the data that had all these fields defined, leaving all those without collector, eventData, recordNumber. So, the deduplication method does not work generally. Similar to the idea selecting some fields to help generate a unique identifier. An idea would be to experiment with which fields would unique identity specific records. Nicky paper - definition duplicate is related to the specimen sampled in the field, not the record. 
+
+Michael - looked into the use cases, GUODA, no roadblock . 
+
+Icaro - I like working with TSV files - easy to import into Python data frames. 
+
+Jorrit - create sub-set of data
+
+Michael - with sample data I can get familiar with data and processing technique. 
+
+Icaco - with sample data I can create a python script to create hashes from several fields. Check which fields are the best indicators of uniqueness. 
+
+
+
