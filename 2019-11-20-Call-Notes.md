@@ -8,7 +8,7 @@ video/voice @ https://ufl.zoom.us/j/389577723 (meeting ID: 389-577-723)
 notes @ https://pad.carpentries.org/collab 
 
 ## Attendees 
-Jorrit, Jose, Icaro (absent), Michael, Parth (absent)
+Jorrit, Jose (absent), Icaro (absent), Michael, Parth (absent)
 
  ## Agenda  
 1. previous action items 
