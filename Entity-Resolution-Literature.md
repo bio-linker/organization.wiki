@@ -30,3 +30,5 @@ https://www.ailab.microsoft.com/vectorsearchexperiment - "vector search" just re
 
 Beautiful Data: Introduction to Practical Data Science, Spring 2019, Instructor: Alex Szalay
 TA: Lingyuan Ji, http://www.sdss.jhu.edu/~szalay/class/2019/data.htm .
+
+Also, see poster on Probabilistic linking by Austalian National Statistical Service at https://toolkit.data.gov.au/images/8/83/Sheet_4_-_Probabilistic_linking.pdf 
