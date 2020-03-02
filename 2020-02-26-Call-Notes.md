@@ -51,7 +51,7 @@ Michael - linking to parse event to the download event directly. I'd like make s
 
 Michael - About the implementation of #2 - capturing parse events . 
 
-Michael - architecture vision - cause -> effect can be inferred without - "it" knowns who emitted statements, and now what statement caused it. 
+Michael - architecture vision - cause -> effect can be inferred without - "it" knowns who emitted statements, and now what statement caused it. See https://github.com/bio-linker/organization/wiki/InformActivities.png
 
 Current practice:
 
