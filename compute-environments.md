@@ -47,3 +47,33 @@ Academic "clouds"
  * mentions per-node and centralized storage system.
  * not sure what the typical quota are
 
+
+Corporate Clouds
+
+1. Amazon Web Services
+
+ * https://aws.amazon.com/s3/pricing ~ storage: $0.023 / GB / month. ~ transfer out: ~0.08 per GB (!!) ~ transfer in: $0.00 per GB. Remeniscent of the california model - you can checkout any time you'd like, but can never leave.
+
+2. Azure cloud (Microsoft)
+ * https://azure.microsoft.com/en-us/pricing/details/storage/blobs/ - Azure Blob Store ~ storage: ~$0.0184 / GB / month ~ transfer out ~ free? ~ transfer in ~ free? - note there's a difference between the premium/hot storage and cold / archival storage: the former is most expensive to keep, cheaper to access, the latter is cheaper to keep, but more expensive to access.
+
+3. Google Cloud 
+ * https://cloud.google.com/storage/pricing - cloud storage - $0.026 / GB / month ~ transfer out ~ $0.12 per GB . California model. 
+
+
+Academic and Corporate Clouds usage 
+
+At first glance, academic cloud storage explicitly outscope the data storage. Instead, the focus is on compute power combined with limited (local) storage on compute nodes. So, the assumption for large datasets is that they are kept elsewhere. 
+
+The commercial clouds capitalize on data by making it easy to upload data (~ free) and hard to take it out (transfer out), while keeping the costs of keeping the data around somewhat manageable. 
+
+In case of academic projects with limited resources and large datasets to process, the optimal use of cloud infrastructures is to keep the datasets outside of the cloud infrastructures in individual data publications (e.g., zenodo, internet archive) and use clouds only for analysis in which the volume in the output is either small or only retrieved once and stored offline or in some other data publication framework. 
+
+
+Back of the napkin calculation: 
+
+To keep 1TB of data, you'd have to pay 1024* 0.02 ~ $20.48 / month - without any usage. A one-time transfer of the 1TB datasets out of a cloud infrastructure costs about ~ 1024 GB * 0.1 ~ $200 (!) . So, this data model is affordable only if you keep the data without a specific cloud and only retrieve low volume, summarized results (e.g., aggregates, link tables). In short, cloud infrastructures are not suited for low budget, high volume (note that 1TB is not considered high volume for imaging) academic projects. 
+
+Even leaving out the CPU cycles needed to do computation. So, one needs to store and archive large datasets outside of commercial cloud infrastructures to avoid having to pay a significant amount of money to retrieve the data from a cloud infrastructure. So, the business model centers around data locality.
+
+Conclusion: the main bottleneck of designing a compute infrastructure for computing for 1TB on the cheap is data locality and network bandwidth. Given that hard disks are cheap, local transfer speeds a relatively fast, datasets can be copied reliably, and the postal service is cheap and relatively reliable, perhaps the best solution to distribute large datasets for project on a budget is to mail a $60 1TB hard disk pre-loaded with the dataset. 
