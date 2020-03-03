@@ -7,6 +7,8 @@ Requirements:
 2. fast-io (NVMe or equivalent)
 3. at least 3 node cluster
 
+Specs of current cluster are available at https://github.com/bio-guoda/guoda-services/wiki/Overview#hardware - in short 14 nodes with 8 cores, 24 GB memory and 2x500GB spinning disk for each node. Space estimate for this project was made by Icaro in Feb/Mar 2019, see https://github.com/bio-linker/change_tracker/blob/master/SpaceRequirements.pdf .
+
 
 Academic "clouds"
 
@@ -53,13 +55,29 @@ Corporate Clouds
 1. Amazon Web Services
 
  * https://aws.amazon.com/s3/pricing ~ storage: $0.023 / GB / month. ~ transfer out: ~0.08 per GB (!!) ~ transfer in: $0.00 per GB. Remeniscent of the california model - you can checkout any time you'd like, but can never leave.
+ * via https://calculator.s3.amazonaws.com/index.html - compute: 12 x h1.2xlarge (8 core, 32 GB mem, 2T HDD) ~ 12 * $0.4680/hr ~ $ 4110.96 /month (on-demand, excluding storage)  
 
 2. Azure cloud (Microsoft)
  * https://azure.microsoft.com/en-us/pricing/details/storage/blobs/ - Azure Blob Store ~ storage: ~$0.0184 / GB / month ~ transfer out ~ free? ~ transfer in ~ free? - note there's a difference between the premium/hot storage and cold / archival storage: the former is most expensive to keep, cheaper to access, the latter is cheaper to keep, but more expensive to access.
+ * from https://azure.microsoft.com/en-us/pricing/calculator - 12 D4 (8 vCPU(s), 28 GB RAM) x 730 Hours; Linux – Ubuntu; Pay as you go; 0 managed OS disks – S4, 100 transaction units $5,396.21 / month or ~ $7.30 /hr
 
 3. Google Cloud 
  * https://cloud.google.com/storage/pricing - cloud storage - $0.026 / GB / month ~ transfer out ~ $0.12 per GB . California model. 
+ * 12 x (8 core / 24GB / 2x500GB) ~ (n1-standard-8 + 2x375 SSD) ~ $0.348 / hour ~ $3k a month.  
 
+4. Hetzner 
+
+ * cloud servers via https://www.hetzner.com/cloud - 8 vCPU / 32 GB RAM / 240 GB diskspace / 20TB traffic ~ EUR 35.58 ~ 12 x 35.58 = 426.96
+ * 0.05 € / GB per month for block storage up to 10 TB with + 20 TB of included traffic
+ * dedicated servers "bare metal") - EX62-NVMe - dedicated server 8 CPU / 64 GB RAM / 2x 1TB NMVe ~ 76.16 € / month ~ 12 x 76.16 ~ 913.92 € / month  ~ unlimited traffic 
+ * storage boxes https://www.hetzner.com/storage/storage-box  ~  2TB from 11.78 € /mo ~ traffic 10TB / prepackaged with various transfer protocols.
+
+5. Linode
+
+ * virtual machines ~ 32 GB RAM / 8 Cores / 640 GB SSD  / 16 TB traffic / 40 Gbps in 7000 Mbps out / $160 / mo ($.24 / hr) ~ 12 * (1200 + 720) ~ $1920 /mo
+ * dedicated ~ 32 GB / 16 Cores / 640 GB SSD /7 TB / 40 Gbps 	7000 Mbps /$240 / mo ($.36 / hr) ~ 12 * 240 ~ 2400 + 480 ~ $2880 /mo
+ * storage ~ blob storage ~ 1TB $20/mo + 1TB outbound transfer / mo . 0.01 /GB for additional outbound. 
+ * storage ~ block storage ~ 1280 GiB ~ $128/mo ($0.10/GiB per month) 
 
 Academic and Corporate Clouds usage 
 
