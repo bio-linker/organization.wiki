@@ -1,5 +1,5 @@
 
-Due to personnel limitations at ACIS Lab at UFL, alternatives are considered to do number crunching for the EAGER project.
+We are considering alternative to do number crunching for the EAGER project.
 
 Requirements:
 
