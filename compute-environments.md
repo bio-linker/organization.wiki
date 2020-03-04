@@ -9,8 +9,9 @@ Requirements:
 
 Specs of current cluster are available at https://github.com/bio-guoda/guoda-services/wiki/Overview#hardware - in short 14 nodes with 8 cores, 24 GB memory and 2x500GB spinning disk for each node. Space estimate for this project was made by Icaro in Feb/Mar 2019, see https://github.com/bio-linker/change_tracker/blob/master/SpaceRequirements.pdf .
 
+Below is an overview of academic and corporate "cloud" offerings and a discussion / conclusion on how to move forward with the eager computer environment.
 
-Academic "clouds"
+# Academic alternatives
 
 1. Jetstream
  * [jetstream](https://jetstream-cloud.org/)
@@ -50,7 +51,7 @@ Academic "clouds"
  * not sure what the typical quota are
 
 
-Corporate "clouds"
+# Corporate alternatives
 
 1. Amazon Web Services
  * https://aws.amazon.com/s3/pricing ~ storage: $0.023 / GB / month. ~ transfer out: ~0.08 per GB (!!) ~ transfer in: $0.00 per GB. Remeniscent of the hotel california model - you can checkout any time you'd like, but can never leave.
