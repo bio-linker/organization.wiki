@@ -27,15 +27,13 @@ Jorrit, Michael
 
 
 ## Action Items
-1. (Michael, ongoing) - publish 10 Feb 2020 presentation to iDigBio folks on OSF. 
-1. (Jorrit/Michael, ongoing) - add support for recording RSS parse activities in provenance log (new feature)
+1. (Jorrit/Michael, ongoing) - add support for recording RSS parse activities in provenance log (new feature); more generally, implement activity tracking
 1. (Michael, ongoing) - regenerate figures after applying patch (?) / if the overlap iDigBio registered data with GBIF, we can patch the provenance logs. If not, we might have to consider to drop the figure or exclude period July-October 2019.
 1. (Michael) - add a new feature request to allow online-enable reprocessing of preston provenance logs
 1. (Jose, Michael, Jorrit, ongoing) What is needed to redo the "Toward Reliable ..." paper so that it applies to individual digital specimen object? Can we write a paper "Toward Reliable Digtal specimen object references" ? Use https://drive.google.com/drive/folders/1WErBo2AJSC8GrY43PnciEcN8hq7Fds2N?usp=sharing to share ideas.
 1. (Jorrit, ongoing) NSF directorates / programs for future grants
 1. (Jose) to look into the travel budget and see whether either Jorrit can attend Digital Data in Biodiversity research.
 1. (Jorrit) - look into using Jetstream for our large scale computation needs
-1. (Michael) - implement activity tracking in Preston
 
 ## Notes
 
