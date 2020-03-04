@@ -50,48 +50,47 @@ Academic "clouds"
  * not sure what the typical quota are
 
 
-Corporate Clouds
+Corporate "clouds"
 
 1. Amazon Web Services
-
- * https://aws.amazon.com/s3/pricing ~ storage: $0.023 / GB / month. ~ transfer out: ~0.08 per GB (!!) ~ transfer in: $0.00 per GB. Remeniscent of the california model - you can checkout any time you'd like, but can never leave.
- * via https://calculator.s3.amazonaws.com/index.html - compute: 12 x h1.2xlarge (8 core, 32 GB mem, 2T HDD) ~ 12 * $0.4680/hr ~ $ 4110.96 /month (on-demand, excluding storage)  
+ * https://aws.amazon.com/s3/pricing ~ storage: $0.023 / GB / month. ~ transfer out: ~0.08 per GB (!!) ~ transfer in: $0.00 per GB. Remeniscent of the hotel california model - you can checkout any time you'd like, but can never leave.
+ * via https://calculator.s3.amazonaws.com/index.html - compute: 12 x h1.2xlarge (8 core, 32 GB mem, 2T HDD) ~ 12 * $0.4680/hr ~ $ 4110.96 /month (on-demand, excluding storage).
 
 2. Azure cloud (Microsoft)
- * https://azure.microsoft.com/en-us/pricing/details/storage/blobs/ - Azure Blob Store ~ storage: ~$0.0184 / GB / month ~ transfer out ~ free? ~ transfer in ~ free? - note there's a difference between the premium/hot storage and cold / archival storage: the former is most expensive to keep, cheaper to access, the latter is cheaper to keep, but more expensive to access.
+ * https://azure.microsoft.com/en-us/pricing/details/storage/blobs/ - Azure Blob Store ~ storage: ~$0.0184 / GB / month ~ note there's a difference between the premium/hot storage and cold / archival storage: the former is most expensive to keep, cheaper to access, the latter is cheaper to keep, but more expensive to access. 
+ * https://azure.microsoft.com/en-us/pricing/details/bandwidth/ - transfer out ~ $0.087 / GB  ~ transfer in ~ free. Hotel California model.
  * from https://azure.microsoft.com/en-us/pricing/calculator - 12 D4 (8 vCPU(s), 28 GB RAM) x 730 Hours; Linux – Ubuntu; Pay as you go; 0 managed OS disks – S4, 100 transaction units $5,396.21 / month or ~ $7.30 /hr
 
 3. Google Cloud 
- * https://cloud.google.com/storage/pricing - cloud storage - $0.026 / GB / month ~ transfer out ~ $0.12 per GB . California model. 
- * 12 x (8 core / 24GB / 2x500GB) ~ (n1-standard-8 + 2x375 SSD) ~ $0.348 / hour ~ $3k a month.  
+ * https://cloud.google.com/storage/pricing - cloud storage - $0.026 / GB / month ~ transfer out ~ $0.12 per GB . Hotel California model. 
+ * 12 x (8 core / 24GB / 2x500GB) ~ (n1-standard-8 + 2x375 SSD) ~ $0.348 / hour ~ $3k a month.
 
 4. Hetzner 
-
  * cloud servers via https://www.hetzner.com/cloud - 8 vCPU / 32 GB RAM / 240 GB diskspace / 20TB traffic ~ EUR 35.58 ~ 12 x 35.58 = 426.96
  * 0.05 € / GB per month for block storage up to 10 TB with + 20 TB of included traffic
  * dedicated servers "bare metal") - EX62-NVMe - dedicated server 8 CPU / 64 GB RAM / 2x 1TB NMVe ~ 76.16 € / month ~ 12 x 76.16 ~ 913.92 € / month  ~ unlimited traffic 
  * storage boxes https://www.hetzner.com/storage/storage-box  ~  2TB from 11.78 € /mo ~ traffic 10TB / prepackaged with various transfer protocols.
 
 5. Linode
-
  * virtual machines ~ 32 GB RAM / 8 Cores / 640 GB SSD  / 16 TB traffic / 40 Gbps in 7000 Mbps out / $160 / mo ($.24 / hr) ~ 12 * (1200 + 720) ~ $1920 /mo
  * dedicated ~ 32 GB / 16 Cores / 640 GB SSD /7 TB / 40 Gbps 	7000 Mbps /$240 / mo ($.36 / hr) ~ 12 * 240 ~ 2400 + 480 ~ $2880 /mo
  * storage ~ blob storage ~ 1TB $20/mo + 1TB outbound transfer / mo . 0.01 /GB for additional outbound. 
  * storage ~ block storage ~ 1280 GiB ~ $128/mo ($0.10/GiB per month) 
 
-Academic and Corporate Clouds usage 
+## Academic vs. Corporate Clouds usage 
 
-At first glance, academic cloud storage explicitly outscope the data storage. Instead, the focus is on compute power combined with limited (local) storage on compute nodes. So, the assumption for large datasets is that they are kept elsewhere. 
+At first glance, academic cloud storage explicitly outscope the data storage. Instead, the focus is on compute power combined with limited (local) storage on compute nodes. So, the assumption for large datasets is that they are kept elsewhere. The compute quota are set and can be accessed by traditional research institutions after going through some paperwork. Access for PIs and their lab members only. 
 
-The commercial clouds capitalize on data by making it easy to upload data (~ free) and hard to take it out (transfer out), while keeping the costs of keeping the data around somewhat manageable. 
+The "big three" commercial clouds (e.g., AWS, Azure, Google Cloud) capitalize on data by making it easy to upload data (~ free) and hard to take it out (transfer out), while keeping the costs of keeping the data around somewhat manageable. A notable exception is Hetzner (unlimited bandwidth for dedicated servers) and Linode (generous free tier ~1TB). The compute infrastructure for the "big three" are expensive to run continuously compared to providers like Hetzner and Linode.
 
-In case of academic projects with limited resources and large datasets to process, the optimal use of cloud infrastructures is to keep the datasets outside of the cloud infrastructures in individual data publications (e.g., zenodo, internet archive) and use clouds only for analysis in which the volume in the output is either small or only retrieved once and stored offline or in some other data publication framework. 
+In case of academic projects with limited resources and large datasets to process, the optimal use of cloud infrastructures is to keep the datasets outside of the cloud infrastructures in individual data publications (e.g., zenodo, internet archive, locally hosted academic storage servers) and use clouds only for analysis in which the volume in the output is either small or only retrieved once and stored offline or in some other data publication framework. 
 
+## Conclusion
+The major design constraints for a compute infrastructure with ~1TB data volumes on the cheap are: data locality and network bandwidth. Given that hard disks are cheap, local transfer speeds a relatively fast, datasets can be copied reliably, and the postal service is cheap and relatively reliable, perhaps the best solution to distribute large datasets for project on a budget is to mail a $60 1TB hard disk pre-loaded with the dataset. Alternatively, a cloud service should be chosen that does not impose the "hotel california" model and offers reasonable bandwidth and has reasonable compute costs.
 
-Back of the napkin calculation: 
+## Appendix A: Back of the napkin storage cost calculation: 
 
 To keep 1TB of data, you'd have to pay 1024* 0.02 ~ $20.48 / month - without any usage. A one-time transfer of the 1TB datasets out of a cloud infrastructure costs about ~ 1024 GB * 0.1 ~ $200 (!) . So, this data model is affordable only if you keep the data without a specific cloud and only retrieve low volume, summarized results (e.g., aggregates, link tables). In short, cloud infrastructures are not suited for low budget, high volume (note that 1TB is not considered high volume for imaging) academic projects. 
 
 Even leaving out the CPU cycles needed to do computation. So, one needs to store and archive large datasets outside of commercial cloud infrastructures to avoid having to pay a significant amount of money to retrieve the data from a cloud infrastructure. So, the business model centers around data locality.
 
-Conclusion: the main bottleneck of designing a compute infrastructure for computing for 1TB on the cheap is data locality and network bandwidth. Given that hard disks are cheap, local transfer speeds a relatively fast, datasets can be copied reliably, and the postal service is cheap and relatively reliable, perhaps the best solution to distribute large datasets for project on a budget is to mail a $60 1TB hard disk pre-loaded with the dataset. 
