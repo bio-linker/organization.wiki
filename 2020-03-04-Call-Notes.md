@@ -1,0 +1,59 @@
+previous notes https://github.com/bio-linker/organization/wiki/2020-02-19-Call-Notes 
+
+## Date / Time 
+04 Mar 2020 14:00 EST (Wed) 
+
+video/voice @ https://ufl.zoom.us/j/389577723 (meeting ID: 389-577-723)
+
+notes @ https://pad.carpentries.org/collab 
+
+## Attendees 
+Jorrit, Michael, Jose 
+
+ ## Agenda  
+1. previous action items 
+1. Plan conference agenda, abstract submission and attendance
+      * SPNCH Edinburgh June 2020 - (deadline passed, abstract submitted)
+
+    * idigbio-summit-TDWG Sept 2020 (deadline March 31 2020) 
+
+    * Digital Data in Biodiversity Research (June 2020, deadline 24 April 2020) 
+
+1. discuss recently discovered Preston bug https://github.com/bio-guoda/preston/issues/32 - root cause + monitoring + future prevention
+1. update on R package related to "preston" content tracking: https://github.com/cboettig/contenturi .
+1. paper #2: "Toward Reliable Digital Natural History Specimen Object References" - Connect NSid / Digital Specimen Object to our research questions
+1. Infrastructure commitments / update (e.g., DwC-A corpus, Preston observatories, performance, deeplinker domain migration, https://linker.bio instead of https://deeplinker.bio )
+1. update on paper #1 "Toward Reliable Biodiversity Dataset References" 
+1. Define research activities/goals for spring 2020 (e.g., NSid, paper on digital specimen referencing)
+1. Discuss follow-up grant opportunities
+1. Come up with infrastrure shopping list + proposals to do "cloud" service instead of hosting machines at ACIS. 
+
+
+## Action Items
+1. (Michael, ongoing) - publish 10 Feb 2020 presentation to iDigBio folks on OSF. 
+1. (Jorrit/Michael, ongoing) - add support for recording RSS parse activities in provenance log (new feature)
+1. (Michael, ongoing) - regenerate figures after applying patch (?) / if the overlap iDigBio registered data with GBIF, we can patch the provenance logs. If not, we might have to consider to drop the figure or exclude period July-October 2019.
+1. (Michael) - add a new feature request to allow online-enable reprocessing of preston provenance logs
+1. (Jose, Michael, Jorrit, ongoing) What is needed to redo the "Toward Reliable ..." paper so that it applies to individual digital specimen object? Can we write a paper "Toward Reliable Digtal specimen object references" ? Use https://drive.google.com/drive/folders/1WErBo2AJSC8GrY43PnciEcN8hq7Fds2N?usp=sharing to share ideas.
+1. (Jorrit, ongoing) NSF directorates / programs for future grants
+1. (Jose) to look into the travel budget and see whether either Jorrit can attend Digital Data in Biodiversity research.
+1. (Jorrit) - look into using Jetstream for our large scale computation needs
+1. (Michael) - implement activity tracking in Preston
+1. (Jose) - author and share a 2-pager "mindshare" with Bill at NSF
+1. (Michael, Jorrit, Jose) - to share candidate titles for talks at TDWG and/or Digital Data
+
+## Notes
+
+Michael / Jose - some discussion about the candidate titles for conference talks
+
+Jorrit - looked into costs and services of various cloud providers; big 3 (amazon, microsoft, google) are pricey, but free to upload data, but very expensive to retrieve data; academic providers don't give much persistent storage, so data transfer speed becomes an issue; smaller commercial providers (e.g. Hetzner, Linode) are cheaper than big 3. 
+https://github.com/bio-linker/organization/wiki/compute-environments .
+
+Michael - Apache Giraffe for graph processing / our methods ideally should not dependent on the specific implementation of some compute platform. 
+
+Jorrit - engaged in discussion regarding "cloud" enabled GBIF - https://discourse.gbif.org/t/gbif-exports-as-public-datasets-in-cloud-environments/1835/5 .
+
+Michael - I'll talk to our IT people about costs for installing new/upgraded hardward in our local ACIS infrastructure, especially compared to costs for cloud-based solutions; I'll share Jorrit's summary of cloud providers with our IT
+
+Michael & Jorrit - we'll have a 8 AM PST / 11 AM EST workshop on Friday
+
