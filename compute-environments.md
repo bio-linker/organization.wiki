@@ -7,7 +7,7 @@ Requirements:
 2. fast-io (NVMe or equivalent)
 3. at least 3 node cluster
 
-Specs of current cluster are available at https://github.com/bio-guoda/guoda-services/wiki/Overview#hardware - in short 14 nodes with 8 cores, 24 GB memory and 2x500GB spinning disk for each node. Space estimate for this project was made by Icaro in Feb/Mar 2019, see https://github.com/bio-linker/change_tracker/blob/master/SpaceRequirements.pdf .
+Specs of current cluster are available at https://github.com/bio-guoda/guoda-services/wiki/Overview#hardware - in short 14 nodes with 8 cores, 24 GB memory and 2x500GB spinning disk for each node. Space estimate for this project was made by Icaro in Feb/Mar 2019, see https://github.com/bio-linker/change_tracker/blob/master/SpaceRequirements.pdf . Please also see [Apache Spark Hardware Provisioning Page](https://spark.apache.org/docs/latest/hardware-provisioning.html) .
 
 Below is an overview of academic and corporate "cloud" offerings and a discussion / conclusion on how to move forward with the eager computer environment.
 
