@@ -91,7 +91,7 @@ The major design constraints for a compute infrastructure with ~1TB data volumes
 
 ## Appendix A: Back of the napkin storage cost calculation: 
 
-To keep 1TB of data, you'd have to pay 1024* 0.02 ~ $20.48 / month - without any usage. A one-time transfer of the 1TB datasets out of a cloud infrastructure costs about ~ 1024 GB * 0.1 ~ $200 (!) . So, this data model is affordable only if you keep the data without a specific cloud and only retrieve low volume, summarized results (e.g., aggregates, link tables). In short, cloud infrastructures are not suited for low budget, high volume (note that 1TB is not considered high volume for imaging) academic projects. 
+To keep 1TB of data, you'd have to pay 1024* 0.02 ~ $20.48 / month - without any usage. A one-time transfer of the 1TB datasets out of a cloud infrastructure costs about ~ 1024 GB * 0.1 ~ $100 (!) . So, this data model is affordable only if you keep the data without a specific cloud and only retrieve low volume, summarized results (e.g., aggregates, link tables). In short, cloud infrastructures are not suited for low budget, high volume (note that 1TB is not considered high volume for imaging) academic projects. 
 
 Even leaving out the CPU cycles needed to do computation. So, one needs to store and archive large datasets outside of commercial cloud infrastructures to avoid having to pay a significant amount of money to retrieve the data from a cloud infrastructure. So, the business model centers around data locality.
 
