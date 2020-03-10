@@ -43,7 +43,7 @@ Option 2) Implode triples using e.g. provenance hashes
     inside hash://aaaaa file
         rssActivityID hadMember URL hash://aaaaa
 
-
+```
 activityId1 isA activity _:activityId1
 statement1 _:activityId1
 statement2 _:activityId1
@@ -55,7 +55,7 @@ activityId2 wasInformedBy activityId **hash://bbbbb
 statement5 **hash://bbbbb
 statement6 **hash://bbbbb
 activityId2 endedAt 12:42 **hash://bbbbb <--- triggers hash calculation of lines 32-35, logs quads into provenance with hashes (**hash://bbbbb)
-
+```
 
 In the queue:
     (statement1, activityId1),
@@ -64,6 +64,7 @@ In the queue:
 
 Then we replay....
 
+```
 activityId1 isA activity hash://aaaaa
 statement1 hash://aaaaa
 statement2 hash://aaaaa
@@ -74,7 +75,7 @@ activityId2 wasInformedBy activityId1 hash://bbbbb
 statement5 hash://bbbbb
 statement6 hash://bbbbb
 activityId2 endedAt 12:42 hash://bbbbb
-
+```
 
 z. Replace (crawl wasStartedBy Preston) with (crawl wasAssociatedWith Preston)
 0. Replace triples with quads
