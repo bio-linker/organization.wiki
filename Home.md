@@ -7,7 +7,8 @@ This is an organizational wiki with notes related to [NSF EAGER: Towards the Web
  * [[preston2spark]] and [Preston analysis](https://github.com/bio-guoda/preston/blob/master/analysis.md) - biodiversity data exploration and analysis using [Preston](https://preston.guoda.bio), [Spark](https://spark.apache.org) and other tools.
  * [Change Tracker](https://github.com/bio-linker/change_tracker) - a repository of data experiments and infrastructure notes
  * [[Entity Resolution Literature]] - https://en.wikipedia.org/wiki/Record_linkage and entity resolution are well studied areas 
- * [[Compute Environments]] 
+ * [[Compute Environments]]
+ * [[Locality Sensitive Hashing]]
  
 
 ## Use Cases
