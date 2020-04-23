@@ -12,7 +12,7 @@ Topics: The 2020 conference hopes to attract an increased number of presentation
 ## Abstract #1
 
 ### Status
-Submitted by Jorrit on 23 April 2020
+Submitted as "presentation + 30 min discussion" by Jorrit on 23 April 2020
 
 ### Title
 Reliable dataset identifiers are essential building blocks for reproducible research
