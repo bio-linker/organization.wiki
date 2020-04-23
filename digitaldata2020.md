@@ -9,8 +9,10 @@ Topics: The 2020 conference hopes to attract an increased number of presentation
 # Deadline
 24 April 2020
 
-
 ## Abstract #1
+
+### Status
+Submitted by Jorrit on 23 April 2020
 
 ### Title
 Reliable dataset identifiers are essential building blocks for reproducible research
@@ -29,24 +31,25 @@ We propose to augment existing location- and DOI-based identification schemes wi
 
 We show how content-based identifiers can be used to version datasets, to track the dataset locations, to monitor their reliability, and to efficiently detect dataset changes. We discuss the results of using our approach on datasets registered in GBIF and iDigBio from Sept 2018 to May 2020. Also, we propose how reliable, decentralized, dataset indexing and archiving systems can be devised. Lastly, we outline a modification to existing data citation practices to help work towards more reproducible and reusable research workflows.
 
+## Abstract #2
 
+### Status
+Submitted by Jorrit on 23 April 2020
 
-## Abstract #2 - big_data <- sum(small_data): use data in R. 
+### Title
+Reliable data use in R
 
 ### Type
 Oral presentation, Discussion
 
 ### Authors
-Carl Boettiger, Jorrit Poelen
-
-### Title
-TBD
-
+Jorrit Poelen, Carl Boettiger
 
 ### Abstract
-TBD
 
+As R is becoming a standard research tool, a basic question remains: how to reliably reference data used in R programs? 
 
+Almost any R user can sympathize with the problems of having local paths (e.g., read.csv("path/to/file.csv") ), and that URLs aren't much better (or worse when bandwidth is limiting). R developers have largely sidestepped this problem by packaging the data in the code, which has made datasets like "iris" and "mcars" famous. However, this approach is of little help to any real-world data.
 
-
+With help of code examples and R package "contentid", we show how to write R code that is agnostic to the location of data, works with local / remote data, and ensures that the requested data is used.
 
