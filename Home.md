@@ -32,4 +32,7 @@ draft | [[Use-Case---Parasite-Tracker]] |
 draft | [[Use-Case---Taxonomic-Classification-Validation-using-BOLD-and-Geospatial-Ranges]] |
 
 ## Meeting Notes
-See https://pad.carpentries.org/collab for upcoming meeting date/time and live meeting notes. Use side bar to navigate archived meeting notes. 
+See https://pad.carpentries.org/collab for upcoming meeting date/time and live meeting notes. Use side bar to navigate archived meeting notes.
+
+## Workshops
+ * [[Data-Visualization-Workshop-Day-1]] - think session about visualizing information contained in Preston-generated provenance logs
