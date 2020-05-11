@@ -35,4 +35,4 @@ draft | [[Use-Case---Taxonomic-Classification-Validation-using-BOLD-and-Geospati
 See https://pad.carpentries.org/collab for upcoming meeting date/time and live meeting notes. Use side bar to navigate archived meeting notes.
 
 ## Workshops
- * [[Data-Visualization-Workshop-Day-1]] - think session about visualizing information contained in Preston-generated provenance logs
+ * [[Data-Visualization-Workshop]] - think session about visualizing information contained in Preston-generated provenance logs
