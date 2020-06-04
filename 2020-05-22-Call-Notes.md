@@ -1,7 +1,7 @@
 previous notes  https://github.com/bio-linker/organization/wiki/2020-05-18-Call-Notes
 
 ## Date / Time 
-21 May 2020 14:00 EST (Thu) 
+22 May 2020 14:00 EST (Mon)
 
 video/voice @ https://ufl.zoom.us/j/ (meeting ID: 389-577-723)
 
