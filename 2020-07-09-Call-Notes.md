@@ -1,4 +1,4 @@
-https://github.com/bio-linker/organization/wiki/2020-07-03-Call-Notes
+https://github.com/bio-linker/organization/wiki/2020-07-01-Call-Notes
 
 ## Date / Time 
 9 July 2020 14:00 EST (Wed) 
