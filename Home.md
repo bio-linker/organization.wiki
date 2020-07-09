@@ -9,7 +9,7 @@ This is an organizational wiki with notes related to [NSF EAGER: Towards the Web
  * [[Entity Resolution Literature]] - https://en.wikipedia.org/wiki/Record_linkage and entity resolution are well studied areas 
  * [[Compute Environments]]
  * [[Locality Sensitive Hashing]]
- * [[Indexing and Searching for Similar Contents]]
+ * [[Indexing Contents for Similarity Queries]]
  
 
 ## Use Cases
