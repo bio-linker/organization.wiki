@@ -43,3 +43,5 @@ Coming soon.
 For now, refer to the paper on TLSH. Sections II and III provide a fairly concise explanation of how TLSH hashes are computed and compared.
 - TLSH paper: https://github.com/trendmicro/tlsh/blob/master/TLSH_CTC_final.pdf
 - TLSH GitHub: https://github.com/trendmicro/tlsh
+
+Also see an example on finding similar TLSH hashes with ElasticSearch: [[TLSH-Example]]
