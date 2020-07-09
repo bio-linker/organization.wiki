@@ -1,4 +1,3 @@
-# Indexing Contents for Similarity Queries
 ## Using the index
 To index content, we calculate its TikaTLSH ahd SHA256 hashes, then feed them into the index. The index creates a "document" for each TikaTLSH-SHA256 hash pair. Each document contains a SHA256 hash and a representation of the TikaTLSH hash (the representation is a point in a 128-dimensional space; this high-dimensional space allows us to search for nearby points; this is discussed later).
 
