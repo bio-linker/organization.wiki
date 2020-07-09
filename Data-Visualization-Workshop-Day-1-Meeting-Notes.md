@@ -58,6 +58,8 @@ Katherine goes first
 
 ### Speedy Dish (https://www.allrecipes.com/recipe/142074/spiedies/)
 
+[[vis-workshop-resources/katherine-dish-1.jpg]]
+
 Notes: Timelapse Visualization- video (subset of graph) 
 Every time a new node appears we add this graph to timelapse with the timestamp of this new node.  (Select time for the timelapse).  Play button for from day started to relevant days (showing range of days for prohibitively large graphs (perhaps by month, for example)).  
 
@@ -94,6 +96,8 @@ Katherine goes next!
 
 ### Nova Dish
 
+[[vis-workshop-resources/katherine-dish-2.jpg]]
+
 Sort nodes, so depending on how the user sorts they get different things.  So, maybe give pages (1-x).  Option to limit to # nodes on screen.  List of nodes all related by the one filter.  Limited view of nodes connected to chosen node.  
 
 Andrew goes next!
@@ -122,6 +126,8 @@ how are urls tracked and how they changed? Shown by a square grid. Each square r
 Katherine goes next!
 
 ### 100% Spice Dish (0 calories)
+
+[[vis-workshop-resources/katherine-dish-3.jpg]]
 
 Pop up with information of node if hovered over instead of storing on node, and then more infomration if clicked than if hovered over.  Select node to get more information.  See more nodes that have relationship with node clicked on within the popup.  Scroll bar if a lot of information within popup.  
 
